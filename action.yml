@@ -1,0 +1,19 @@
+name: PkgSentinel
+description: Scan a package directory, archive or registry release without installing it
+inputs:
+  target:
+    description: Path, npm:name@version or pypi:name@version
+    required: true
+  sarif:
+    description: SARIF output file
+    default: pkgsentinel.sarif
+runs:
+  using: composite
+  steps:
+    - run: pip install "${{ github.action_path }}"
+      shell: bash
+    - run: pkgsentinel scan "$TARGET" --sarif "$SARIF"
+      shell: bash
+      env:  # passed through the environment so inputs are never interpreted as shell code
+        TARGET: ${{ inputs.target }}
+        SARIF: ${{ inputs.sarif }}

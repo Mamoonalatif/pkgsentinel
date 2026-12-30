@@ -1,0 +1,1922 @@
+[
+ {
+  "ecosystem": "npm",
+  "name": "chalk",
+  "releases": [
+   {
+    "version": "5.4.1",
+    "time": "2024-12-21T17:04:53.006Z",
+    "url": "https://registry.npmjs.org/chalk/-/chalk-5.4.1.tgz",
+    "algorithm": "sha512",
+    "digest": "ce0559ba8d9671981f5049ac9fa78ede420d7b15bc44013899a890f1036cf02b693c24b232262c50b4771d06249b7c3c14803749b7abc8c24c4a5746b16f94df"
+   },
+   {
+    "version": "5.5.0",
+    "time": "2025-08-03T23:22:09.818Z",
+    "url": "https://registry.npmjs.org/chalk/-/chalk-5.5.0.tgz",
+    "algorithm": "sha512",
+    "digest": "d6d9bc0d368984f046ddb22455e66dd6264cf467d25f697339e0d5647f51f5f7d11e9987bf167f4218101ff6834e4b30415b7e60775701d4bf227ff7d0e8c26e"
+   },
+   {
+    "version": "5.6.0",
+    "time": "2025-08-17T07:27:47.572Z",
+    "url": "https://registry.npmjs.org/chalk/-/chalk-5.6.0.tgz",
+    "algorithm": "sha512",
+    "digest": "e3a42b490172552132600810db6850fb30daeb46070387c1b2d1e6b520298f5639bcab46dbb7d6a305b4de30a4e4a71b5c458f654211f3de1a011080fc6d647d"
+   },
+   {
+    "version": "5.6.2",
+    "time": "2025-09-08T14:47:54.486Z",
+    "url": "https://registry.npmjs.org/chalk/-/chalk-5.6.2.tgz",
+    "algorithm": "sha512",
+    "digest": "ecdcc12f4acde9f3145be7fb03a228e21e34a90946fb11a6b4cc5f6e71ff2bb4c0b6df094165502beea0d145ca31e549a3257912490db04ad0f29543ddb2c76c"
+   },
+   {
+    "version": "6.0.0",
+    "time": "2026-07-26T14:51:07.269Z",
+    "url": "https://registry.npmjs.org/chalk/-/chalk-6.0.0.tgz",
+    "algorithm": "sha512",
+    "digest": "dae3535c8b934f193b722660014d4141c827721706d315e7aecea3ce441f8fd4ac45af4cdace7313c593f7a852e8a986e0ccd61d2aef1f8dc31759b85d192b16"
+   },
+   {
+    "version": "6.0.1",
+    "time": "2026-09-27T03:40:44.397Z",
+    "url": "https://registry.npmjs.org/chalk/-/chalk-6.0.1.tgz",
+    "algorithm": "sha512",
+    "digest": "fc27ba28d9b7bc86d674c94d9dae9154867f2024319c9c4289c7ade4b04a2bd65f7c192acc3c34c61f4488a4a58dd46d8884354b5cf862072c714506ccd096ac"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "debug",
+  "releases": [
+   {
+    "version": "4.3.5",
+    "time": "2024-05-31T11:40:15.895Z",
+    "url": "https://registry.npmjs.org/debug/-/debug-4.3.5.tgz",
+    "algorithm": "sha512",
+    "digest": "a6dd1b3449a778322f74bd57b1df680d0ff0ad04645c34f80145a535934f2af5b9c7f8f23bd5455e42543f4eef436ba99b0e4f95a21368f29cdf58cad7757e8e"
+   },
+   {
+    "version": "4.3.6",
+    "time": "2024-07-27T09:23:24.842Z",
+    "url": "https://registry.npmjs.org/debug/-/debug-4.3.6.tgz",
+    "algorithm": "sha512",
+    "digest": "3bfd3d05de19d5f06b53857392116a560a4fcda19bc3a4a6f45124053d40fd80574051aeb92c5ad5d3769f18314b7e0998a5ea631f02640c0456824522651722"
+   },
+   {
+    "version": "4.3.7",
+    "time": "2024-09-06T00:52:57.702Z",
+    "url": "https://registry.npmjs.org/debug/-/debug-4.3.7.tgz",
+    "algorithm": "sha512",
+    "digest": "12bda773f1fb46b3176411421229ba4c298c934d99f2f2c2d916e2d4a101820a68d1f4ba9744b59e76a9c26222df25bff863896a9d4aae0e30d0783cd280aa81"
+   },
+   {
+    "version": "4.4.0",
+    "time": "2024-12-06T12:32:46.280Z",
+    "url": "https://registry.npmjs.org/debug/-/debug-4.4.0.tgz",
+    "algorithm": "sha512",
+    "digest": "e964d9fc8c4263f4fa0402e8647684e1cb69f719be679918fe9cd86821d115ec958688f196b9bee3acbaf0703a86bd1373012cb28c4d8831142508df3d9fd160"
+   },
+   {
+    "version": "4.4.1",
+    "time": "2025-05-13T20:56:36.431Z",
+    "url": "https://registry.npmjs.org/debug/-/debug-4.4.1.tgz",
+    "algorithm": "sha512",
+    "digest": "29c282aa27ed049719afefbbca4a03204c126b75d6a304df34fa3dd816318d78b260456b51087668bca1c410b0c30fa17a8aed505c44258711ce8b2cb5310161"
+   },
+   {
+    "version": "4.4.3",
+    "time": "2025-09-13T17:25:19.732Z",
+    "url": "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz",
+    "algorithm": "sha512",
+    "digest": "446c305a7c10be455f6af295b76d8518bc3ec5849dcc04709b4aeee83853540dee994e6165cdbc57790ee2cb6062bcab4e52e9baf808f468a28e5b408cd6dca8"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "ms",
+  "releases": [
+   {
+    "version": "1.0.0",
+    "time": "2017-03-19T21:43:15.128Z",
+    "url": "https://registry.npmjs.org/ms/-/ms-1.0.0.tgz",
+    "algorithm": "sha512",
+    "digest": "f39cadc028865270fce2e8ba50b1b528114c6998075b78e0e4a3ebf63b7e64f62def9f972be2466d875d1ab050f914875ce85e9029c2670272c01a05bc597493"
+   },
+   {
+    "version": "2.0.0",
+    "time": "2017-05-16T12:26:06.610Z",
+    "url": "https://registry.npmjs.org/ms/-/ms-2.0.0.tgz",
+    "algorithm": "sha512",
+    "digest": "4e9a7ad0fe885090d3b8eabfe59f1c76c93326e8dfc2a7ce4e4af02308fb211212a679099d3e92c89e0f08f9c63281630bd75d85a979295218b40b7dee2c74e4"
+   },
+   {
+    "version": "2.1.0",
+    "time": "2017-11-30T16:54:16.315Z",
+    "url": "https://registry.npmjs.org/ms/-/ms-2.1.0.tgz",
+    "algorithm": "sha512",
+    "digest": "8156476f6d99ed80f28a26a81a577d2c3e2d52e0c3c5d90325411f4c87a3f4b15e3c5aa213d271234a9315fbbab43ed6bb4de583bb24995c13980e9791e3253d"
+   },
+   {
+    "version": "2.1.1",
+    "time": "2017-11-30T18:30:16.876Z",
+    "url": "https://registry.npmjs.org/ms/-/ms-2.1.1.tgz",
+    "algorithm": "sha512",
+    "digest": "b60a7e765e5c1a4dbcbad624b41b2b16a03b1ca82b8603ec83a67f11f856238825d47c2af01fc6998ff4a1767a9c5f210d57ac4bf1699d8683fe439685842fca"
+   },
+   {
+    "version": "2.1.2",
+    "time": "2019-06-06T17:31:55.859Z",
+    "url": "https://registry.npmjs.org/ms/-/ms-2.1.2.tgz",
+    "algorithm": "sha512",
+    "digest": "b0690fc7e56332d980e8c5f6ee80381411442c50996784b85ea7863970afebcb53fa36f7be4fd1c9a2963f43d32b25ad98b48cd1bf9a7544c4bdbb353c4687db"
+   },
+   {
+    "version": "2.1.3",
+    "time": "2020-12-08T13:54:35.223Z",
+    "url": "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz",
+    "algorithm": "sha512",
+    "digest": "e85973b9b4cb646dc9d9afcd542025784863ceae68c601f268253dc985ef70bb2fa1568726afece715c8ebf5d73fab73ed1f7100eb479d23bfb57b45dd645394"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "commander",
+  "releases": [
+   {
+    "version": "14.0.0",
+    "time": "2025-05-18T06:10:29.194Z",
+    "url": "https://registry.npmjs.org/commander/-/commander-14.0.0.tgz",
+    "algorithm": "sha512",
+    "digest": "dae33dad88cfbf2ab7f4dc0b46a6a22ed587c830b516faf22436b60134d58a6b396004b83eea6c110b03bcfd7816a845af43f8f42603ba08b9f716b12654d744"
+   },
+   {
+    "version": "14.0.1",
+    "time": "2025-09-12T07:27:06.725Z",
+    "url": "https://registry.npmjs.org/commander/-/commander-14.0.1.tgz",
+    "algorithm": "sha512",
+    "digest": "d89915de0519515adb340fb5b2304e60bb0c679704125f064c53f66b8015cf986f6ac00c090d43da5da57bf717fa957837a654d7bce351a84ba485d1ae758bf0"
+   },
+   {
+    "version": "14.0.2",
+    "time": "2025-10-25T12:07:44.078Z",
+    "url": "https://registry.npmjs.org/commander/-/commander-14.0.2.tgz",
+    "algorithm": "sha512",
+    "digest": "4f2c2858d3516e1a03d015ecd4fdd9112716f16e622ab9db8ad848974607fae0a605dd10a4f380f3273cd834b704813931ae859c1554b09ef05540f3e1dbce59"
+   },
+   {
+    "version": "14.0.3",
+    "time": "2026-01-31T01:47:17.592Z",
+    "url": "https://registry.npmjs.org/commander/-/commander-14.0.3.tgz",
+    "algorithm": "sha512",
+    "digest": "1fecb4268fd3d5167da8f3f8121d6991c41c2d1825ada25a48ba323ad1f1bba01aa648d6542cb64a2b75410e31dc39e0f2a0e54ac6447adee0e4fab4e8cbd383"
+   },
+   {
+    "version": "15.0.0",
+    "time": "2026-05-29T09:16:23.076Z",
+    "url": "https://registry.npmjs.org/commander/-/commander-15.0.0.tgz",
+    "algorithm": "sha512",
+    "digest": "cfaeeee1987308bfd3c9dbb5949011b4465859b59a37ba182c76ecbb3a1cafacb837a59901a806dd1438156eb5575ff4fa3226a63dbddd77eb7189ddd6ac6d3e"
+   },
+   {
+    "version": "15.1.0",
+    "time": "2026-11-07T01:27:22.311Z",
+    "url": "https://registry.npmjs.org/commander/-/commander-15.1.0.tgz",
+    "algorithm": "sha512",
+    "digest": "7209d0f3c4d1ad6702ee956ae3a47325544c92dbb75b645c6e7a227677c1b25d5b983081c094bfb9d7086692a80ab6c0618682aaccf5c990952206c8694ddd75"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "semver",
+  "releases": [
+   {
+    "version": "7.8.3",
+    "time": "2026-06-08T15:31:41.168Z",
+    "url": "https://registry.npmjs.org/semver/-/semver-7.8.3.tgz",
+    "algorithm": "sha512",
+    "digest": "c278a56c6c8cc736d8edd34e97b8e929b2d28dc7dec1e2565398f8faee6a5beebfc2e183f4acc818ec999d055204cf44ec3b5669a1f70b21e4a6962b298a31c2"
+   },
+   {
+    "version": "7.8.4",
+    "time": "2026-06-09T23:50:03.612Z",
+    "url": "https://registry.npmjs.org/semver/-/semver-7.8.4.tgz",
+    "algorithm": "sha512",
+    "digest": "ad408e6d39cfdf6434f11daeb88aedeebf4f944a27b939adb9761c5bab399237658f7c5b9f07bedb5c97a6d01461c3000012e46184ed9e6cdbdf0dc40d97ee78"
+   },
+   {
+    "version": "7.8.5",
+    "time": "2026-06-19T18:32:48.972Z",
+    "url": "https://registry.npmjs.org/semver/-/semver-7.8.5.tgz",
+    "algorithm": "sha512",
+    "digest": "63bfca0ec6fc2e3a28669c1aa86cae94ee8342592c8029dc7211c693eb19218e1206f52870c044147e54af57c8e1d57e26f974c3a723bee71a222e34a6e462a0"
+   },
+   {
+    "version": "7.8.6",
+    "time": "2026-11-02T17:05:43.359Z",
+    "url": "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz",
+    "algorithm": "sha512",
+    "digest": "f65a52494e0c972de6aedaeec0bb3578b2bafa0cdbcea78117044d8c88c4fbd2ee0e959d61cb6b4254377a3d489608bb8249e9b134673e82cff03a421ea1c827"
+   },
+   {
+    "version": "6.3.2",
+    "time": "2026-11-02T19:47:36.521Z",
+    "url": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+    "algorithm": "sha512",
+    "digest": "198ac2003c29bbac95e4e02f721910dbb679c3033158010c83934d5a3c8787fe436e8145a9b75bbd8348bd9a2e429c57c9e30fa133a1d2f74f60a95fd19b3075"
+   },
+   {
+    "version": "5.7.3",
+    "time": "2026-11-02T19:47:44.122Z",
+    "url": "https://registry.npmjs.org/semver/-/semver-5.7.3.tgz",
+    "algorithm": "sha512",
+    "digest": "90cd7c04f3aa4e2d3e4c1ebcef4dff18946900c2f931ef880d0b11d49dba601dc414a28d1321c8559b960d7efe58a401ded1f00f0824db805f85da5651bcadbd"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "axios",
+  "releases": [
+   {
+    "version": "1.21.0",
+    "time": "2026-10-27T07:18:54.313Z",
+    "url": "https://registry.npmjs.org/axios/-/axios-1.21.0.tgz",
+    "algorithm": "sha512",
+    "digest": "602cd7301e7743d3d906c87bc8def0b5aa62b7859ea707074b67cff10846b01c52cf962d818a1b57b186956940262f91c5f53bec6413422d8348b5266b8d8460"
+   },
+   {
+    "version": "0.35.0",
+    "time": "2026-11-03T07:17:49.288Z",
+    "url": "https://registry.npmjs.org/axios/-/axios-0.35.0.tgz",
+    "algorithm": "sha512",
+    "digest": "9c80f3386b03100419a2de5a3f9659eb2fc6443bfcc2831a0c931a6ff571959211c34386e863db90031c6b9e7e00ed4982f459aae879a69f918f3043b743767d"
+   },
+   {
+    "version": "1.21.1",
+    "time": "2026-11-09T16:17:55.565Z",
+    "url": "https://registry.npmjs.org/axios/-/axios-1.21.1.tgz",
+    "algorithm": "sha512",
+    "digest": "e9e23943f638bbf526f5d0e5b11a2ae69636af19d44eff8be0fa4b8ad9db93f8b88dbdccc4b6790ac379221dc8cac6de4582b8a51f8feea7ccb0e425f5fc3015"
+   },
+   {
+    "version": "1.22.0",
+    "time": "2026-12-02T19:09:08.591Z",
+    "url": "https://registry.npmjs.org/axios/-/axios-1.22.0.tgz",
+    "algorithm": "sha512",
+    "digest": "9556aca04d18bc8e9ea7b8e8d5d02cba407b955e953bbbaa419bf4df294873883b63655a9a79741629be1013e0a76e2050f82a6c35d100cbf29c05b828ad75f6"
+   },
+   {
+    "version": "0.36.0",
+    "time": "2026-12-02T19:09:30.564Z",
+    "url": "https://registry.npmjs.org/axios/-/axios-0.36.0.tgz",
+    "algorithm": "sha512",
+    "digest": "09d0ba294737871b704eada2624664f040cc5c36d3e9de71f7d1650da8c49a1df6a871fcefb7c19913631b34acef028c6884423a18d8ca95751df44d14fdf5f4"
+   },
+   {
+    "version": "1.23.0",
+    "time": "2026-12-22T18:49:33.982Z",
+    "url": "https://registry.npmjs.org/axios/-/axios-1.23.0.tgz",
+    "algorithm": "sha512",
+    "digest": "4bf7063dff806e0530177254d3fa0630471808a21c3bbb2b1e11cdf98ef683570fff7a64fd2d1aee317ca651178dcf9de10c664ec8662b79bbb6f4989c462e09"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "minimist",
+  "releases": [
+   {
+    "version": "1.2.6",
+    "time": "2022-03-22T02:50:30.352Z",
+    "url": "https://registry.npmjs.org/minimist/-/minimist-1.2.6.tgz",
+    "algorithm": "sha512",
+    "digest": "26c8e79386f0dd826a6336ddc8188db0f5873df3bef94186ef8f42c6cea9782bb95e0e27ade9dae8e571398c6b413ab0c34266c2df9179ff2b820ba69132f3f5"
+   },
+   {
+    "version": "1.2.7",
+    "time": "2022-10-11T01:21:52.310Z",
+    "url": "https://registry.npmjs.org/minimist/-/minimist-1.2.7.tgz",
+    "algorithm": "sha512",
+    "digest": "6f37cbd58519b0fe35826bbfaa3ac493443a8b68b1fdc55e0216c26ea1fdbb7cd8bad4b570b834d2a86b0f4336315742731e127345293f67815a8f6ba2da6aea"
+   },
+   {
+    "version": "0.2.2",
+    "time": "2022-10-11T20:41:29.569Z",
+    "url": "https://registry.npmjs.org/minimist/-/minimist-0.2.2.tgz",
+    "algorithm": "sha512",
+    "digest": "83dda40df00e02ccc346d1cd6a08d93cf23ff657ce15a4412ff51de99d11299b9aff1fb8f5ac13c9d64b8791a485bf345f2e6199cbd934b1b3b1c5b99f9c9dd2"
+   },
+   {
+    "version": "0.2.3",
+    "time": "2023-02-09T20:11:17.634Z",
+    "url": "https://registry.npmjs.org/minimist/-/minimist-0.2.3.tgz",
+    "algorithm": "sha512",
+    "digest": "71d3ab463ce6fdc238b06d5cd4ace0a399291509bad70ae000317cf4bd8e3600aa97058d089dcbe03a0e2da98521a80a85d9d1b82fb879681d441e0ea226f2b9"
+   },
+   {
+    "version": "1.2.8",
+    "time": "2023-02-09T20:59:49.233Z",
+    "url": "https://registry.npmjs.org/minimist/-/minimist-1.2.8.tgz",
+    "algorithm": "sha512",
+    "digest": "db2c8047ca8190ddd8ba17896a7529582e54ddb6f9a2c0f2c0d07c4730d5943c031dba1c009bdeaaa8f5bbcf92543ee39164f8cafb070a95aaa96a80c5bd3308"
+   },
+   {
+    "version": "0.2.4",
+    "time": "2023-02-25T06:18:06.349Z",
+    "url": "https://registry.npmjs.org/minimist/-/minimist-0.2.4.tgz",
+    "algorithm": "sha512",
+    "digest": "3e4aeb9bc363c90f3256df009bd33ec94b7be331378a8921cdb1b56c554d8cb07ddafc0cef585fe3446412caf283df01ba38553a770a9bf0b5c513b1674df42d"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "uuid",
+  "releases": [
+   {
+    "version": "12.0.1",
+    "time": "2026-04-29T12:54:38.598Z",
+    "url": "https://registry.npmjs.org/uuid/-/uuid-12.0.1.tgz",
+    "algorithm": "sha512",
+    "digest": "f686c117cb0c20725635068ee8818e1bc82219afe3529297df86f3ea8e30855b3c334580be1203dad371629e80d9710124fb99497f30b12ffa4c429f20373e9f"
+   },
+   {
+    "version": "11.1.1",
+    "time": "2026-04-29T15:17:24.795Z",
+    "url": "https://registry.npmjs.org/uuid/-/uuid-11.1.1.tgz",
+    "algorithm": "sha512",
+    "digest": "bc8631ac1082fcdfcaf89b37a9237cf20a3b9087cd3ecb2bfe11c27ac28240d0239a0bd84b6a2aafaf6422e7c41be3b8f8f7decce1f811b21e1c27c5a2ff1981"
+   },
+   {
+    "version": "13.0.2",
+    "time": "2026-05-04T13:37:27.339Z",
+    "url": "https://registry.npmjs.org/uuid/-/uuid-13.0.2.tgz",
+    "algorithm": "sha512",
+    "digest": "bf38bdb9167ddbac785d5ef74bfe2a41a4f03d73362418faffa948fdbc871f58cea42cdbd330db7f2b6003d2dc37f8736f697b5904909f1213395c79ba7ff01b"
+   },
+   {
+    "version": "14.0.1",
+    "time": "2026-06-20T11:56:02.499Z",
+    "url": "https://registry.npmjs.org/uuid/-/uuid-14.0.1.tgz",
+    "algorithm": "sha512",
+    "digest": "e99c73569cc35c36b76c959a1e29556b203e047ff5ce6c42268560be6a899e277f80fa0a1f152b4bf682fd3e8b190b4d1d3f971c6f5f5cf241e1df88ad4df413"
+   },
+   {
+    "version": "14.0.2",
+    "time": "2026-08-18T18:21:56.060Z",
+    "url": "https://registry.npmjs.org/uuid/-/uuid-14.0.2.tgz",
+    "algorithm": "sha512",
+    "digest": "c597bfd7aad5e1a6be1c648e0a263661e2d3d4ec9b44baeb90bfd1a9aabba7b18c5578c587eeb0378a0c6208c59a74a7858f2de97a5d97697daa69c762e307c1"
+   },
+   {
+    "version": "14.0.3",
+    "time": "2026-10-10T00:30:19.423Z",
+    "url": "https://registry.npmjs.org/uuid/-/uuid-14.0.3.tgz",
+    "algorithm": "sha512",
+    "digest": "49ce6ed555659fddf2d579f3e11f82ba739973b47d2d47139a18fb45cec48371d571feeb567d853a86bcd767ded16f29de30fbc5ea064986dfa821861f607ac7"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "dotenv",
+  "releases": [
+   {
+    "version": "18.0.5",
+    "time": "2026-09-30T15:50:18.809Z",
+    "url": "https://registry.npmjs.org/dotenv/-/dotenv-18.0.5.tgz",
+    "algorithm": "sha512",
+    "digest": "681ac6bede8a863c5b1276ada8c58e32275fb70b2b0a20afaa1d72348181f50c85d09f9571690a0ccb2f60e126ed94bcda8895f814f5b133ad2250265254e9c1"
+   },
+   {
+    "version": "18.0.6",
+    "time": "2026-10-06T20:42:15.915Z",
+    "url": "https://registry.npmjs.org/dotenv/-/dotenv-18.0.6.tgz",
+    "algorithm": "sha512",
+    "digest": "64c566a2157a0af009b63fbea5937282096e52dea16d1750031736f99eb7e512fafc01bfaee5efe651e7c9b505a3130f2ffcab4cbfedb05e29699bb697b440e9"
+   },
+   {
+    "version": "18.0.7",
+    "time": "2026-10-09T15:21:50.489Z",
+    "url": "https://registry.npmjs.org/dotenv/-/dotenv-18.0.7.tgz",
+    "algorithm": "sha512",
+    "digest": "404bcc105f1c6b718d64926701b3a0c698f950b841be731c511a7e5caaedbea14d3e08c1bd8a2cc10d0997670eec9cc28f1663261afd66e204865ad1c4c7edfd"
+   },
+   {
+    "version": "18.0.8",
+    "time": "2026-10-14T15:51:09.752Z",
+    "url": "https://registry.npmjs.org/dotenv/-/dotenv-18.0.8.tgz",
+    "algorithm": "sha512",
+    "digest": "d8a0dea05a0aff346d7276ee9c20e52c6e5559531ccaa79073a88aeb9a36df59df34072e1ab2a8a9441f24552d048f90952864e472881f1c1e6c1b54977ac47c"
+   },
+   {
+    "version": "18.0.9",
+    "time": "2026-10-22T18:28:31.107Z",
+    "url": "https://registry.npmjs.org/dotenv/-/dotenv-18.0.9.tgz",
+    "algorithm": "sha512",
+    "digest": "ddf54e5b8701d36474eba3d44b09fc3b84c9cb3f4d724425ec5f356e521b6aaf632819b6b5298e2a4cbb647217cc6be454f5c24a7ea3929ce204f65d185b3c4f"
+   },
+   {
+    "version": "18.0.10",
+    "time": "2026-11-09T00:53:33.379Z",
+    "url": "https://registry.npmjs.org/dotenv/-/dotenv-18.0.10.tgz",
+    "algorithm": "sha512",
+    "digest": "f3d140035c5c8732b69b155676be45ff4ae57708ae797b3acc933ceab3bae84cde911d6205d89746d8721be9b91af9096851f70b62c44b36a64e48277662d3d8"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "node-fetch",
+  "releases": [
+   {
+    "version": "2.6.10",
+    "time": "2023-05-08T16:20:45.981Z",
+    "url": "https://registry.npmjs.org/node-fetch/-/node-fetch-2.6.10.tgz",
+    "algorithm": "sha512",
+    "digest": "e58cad8d455bc338c4fc15f837adaf9cf3e418dc6524fc1d03dfc0ad4738a5c33a7184b81e29eebf855acf3c233068275ae890a9c7a639a9e26ffe4fa5cb06ba"
+   },
+   {
+    "version": "2.6.11",
+    "time": "2023-05-09T11:06:32.325Z",
+    "url": "https://registry.npmjs.org/node-fetch/-/node-fetch-2.6.11.tgz",
+    "algorithm": "sha512",
+    "digest": "e08ea974163512d852a83989922364dc9213f1cb30c11f677de5bf70f7546a02581101bb47de56447ef8c29cfb99af0687ff5d23d14ff8e53ed04e05bed039e7"
+   },
+   {
+    "version": "2.6.12",
+    "time": "2023-06-29T19:16:33.256Z",
+    "url": "https://registry.npmjs.org/node-fetch/-/node-fetch-2.6.12.tgz",
+    "algorithm": "sha512",
+    "digest": "0bf7c653613c4e8ba3522bc83b41feb6943a1d6a3878499c8683c8a17b710ab56087174aabe40e1ea1195bbb6e3f72a55776c2f0544c3b99cc082ed99b554fea"
+   },
+   {
+    "version": "3.3.2",
+    "time": "2023-07-25T11:50:17.626Z",
+    "url": "https://registry.npmjs.org/node-fetch/-/node-fetch-3.3.2.tgz",
+    "algorithm": "sha512",
+    "digest": "75107bf2cacdfe5ea0a96ba56a1f52af17989f179d7481b7d3e18ea8affd3a52d5c8b8371cf9ebe92a8e59358e5ca4700b6786602919e7d34db9282f4aba6038"
+   },
+   {
+    "version": "2.6.13",
+    "time": "2023-08-18T20:24:16.578Z",
+    "url": "https://registry.npmjs.org/node-fetch/-/node-fetch-2.6.13.tgz",
+    "algorithm": "sha512",
+    "digest": "4adc4d031875e73afbed0bef926bde490f2e090e3ebf9164bcd4e3d0e1129a21eef95462fe05c0ad7b6458c1253ac39434bb5412f238c92fab76d387653c2540"
+   },
+   {
+    "version": "2.7.0",
+    "time": "2023-08-23T17:18:39.396Z",
+    "url": "https://registry.npmjs.org/node-fetch/-/node-fetch-2.7.0.tgz",
+    "algorithm": "sha512",
+    "digest": "7381517d49bf75b71667b53ed56ab40300b214bfb79edd9b130d39c1fc52cfe0d6a56b22b609928189b2d9d41d5b2282d7af7810b3ea32cfd8cd448da332edf0"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "chokidar",
+  "releases": [
+   {
+    "version": "4.0.1",
+    "time": "2024-09-22T13:10:17.466Z",
+    "url": "https://registry.npmjs.org/chokidar/-/chokidar-4.0.1.tgz",
+    "algorithm": "sha512",
+    "digest": "9fc7a75150840ff29545095a6f586bdcc56971532fc6d6639846bde7abbee188a39664040f6db75cc4988f6b4bb8abebe237024f334d32940351eafbd8c326cc"
+   },
+   {
+    "version": "4.0.2",
+    "time": "2024-12-16T19:06:45.997Z",
+    "url": "https://registry.npmjs.org/chokidar/-/chokidar-4.0.2.tgz",
+    "algorithm": "sha512",
+    "digest": "fdbe7b14af9b6e5494f9d7dec1f15ed2b4f56235437ce99e2d0c0202e0bebf0be02e45dba004eaaa6cbe229bb1e89ac5e8be63a1ee4206714ec3e80b587eb22a"
+   },
+   {
+    "version": "4.0.3",
+    "time": "2024-12-18T22:21:34.451Z",
+    "url": "https://registry.npmjs.org/chokidar/-/chokidar-4.0.3.tgz",
+    "algorithm": "sha512",
+    "digest": "420ceef247c1be8f9c038f7ada39cfd4a912e83a29e4d4ba83b4792c5609af86fc51bf783cf417524b02c3d3ef5e87973d145d751342e42d4941447648c1ad9c"
+   },
+   {
+    "version": "5.0.0",
+    "time": "2025-11-25T23:28:06.854Z",
+    "url": "https://registry.npmjs.org/chokidar/-/chokidar-5.0.0.tgz",
+    "algorithm": "sha512",
+    "digest": "4d0326737c3ee40c63a4bf22222c1e6c5ef77510c5e1f04889e02a1a7f5118259a115c10e856f67067b7d589ecd11448ce28b982827563bc5b330a354f132997"
+   },
+   {
+    "version": "6.0.0",
+    "time": "2026-10-19T20:52:41.519Z",
+    "url": "https://registry.npmjs.org/chokidar/-/chokidar-6.0.0.tgz",
+    "algorithm": "sha512",
+    "digest": "11cd99ef0a5c28188ca51ec3c6d7a8a92fecab91b97760387e9c733efebe7c3ef134d76b4e0867ecbd7563057910dd41de2ef612b7375d54f91645880f1f74f8"
+   },
+   {
+    "version": "6.0.1",
+    "time": "2026-12-10T13:08:33.434Z",
+    "url": "https://registry.npmjs.org/chokidar/-/chokidar-6.0.1.tgz",
+    "algorithm": "sha512",
+    "digest": "0dd0941afeb4fa9ab37e4228699860d67fad6f2441ec1a52a0181c4d7d1dfab2158eb3aa382d158c18e4a8c376d3b0f3b82cb34a928e4b8aea3424d2ed5302a4"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "glob",
+  "releases": [
+   {
+    "version": "15.0.15",
+    "time": "2026-12-26T05:28:04.598Z",
+    "url": "https://registry.npmjs.org/glob/-/glob-15.0.15.tgz",
+    "algorithm": "sha512",
+    "digest": "a42b2fc350f9487fb15e9750949bd3796a42eca6a244ad01e6874e2aa86d45ae5480e39696c7dd4fadaf8f036a00b88d851a6ccbd118f5686591399db44da566"
+   },
+   {
+    "version": "15.0.16",
+    "time": "2026-12-27T01:20:08.562Z",
+    "url": "https://registry.npmjs.org/glob/-/glob-15.0.16.tgz",
+    "algorithm": "sha512",
+    "digest": "fb75906165d86ea7ebd2f7aaa0e4b9965d1b755e85146346f9beae23285026f82de21db3d1b86ebf0b4edc6e53c2599374d376c2120d80912bd9c82a16449263"
+   },
+   {
+    "version": "15.0.17",
+    "time": "2026-12-27T19:33:56.818Z",
+    "url": "https://registry.npmjs.org/glob/-/glob-15.0.17.tgz",
+    "algorithm": "sha512",
+    "digest": "6429455cf808425fe7da622cd9f2e659d6f3a96ef7cd74f1cf7c28a34f949111c2f9e3771ea3ffcb9dab5a00ed8e35dd4c9aff946f206c4c6f641010296bcb1f"
+   },
+   {
+    "version": "15.0.18",
+    "time": "2026-12-28T21:59:21.313Z",
+    "url": "https://registry.npmjs.org/glob/-/glob-15.0.18.tgz",
+    "algorithm": "sha512",
+    "digest": "1f9d6f2f1f971874b070445bd77435787e370831ff23d26fa0fd70d3c069cf3f773b54bf121b4403faeeef12315954fe501727f1658b03a28de15578ede18bc4"
+   },
+   {
+    "version": "15.0.19",
+    "time": "2026-12-29T04:03:31.163Z",
+    "url": "https://registry.npmjs.org/glob/-/glob-15.0.19.tgz",
+    "algorithm": "sha512",
+    "digest": "9257dc9f735a21adffe5d833ff537ab4d3d933d3262443348bfcd3817d4b10ba2030c0d137cbdb59d7ae27c67a920db0ad01d9f779d33b0be44ea7222cf7ee3f"
+   },
+   {
+    "version": "15.0.20",
+    "time": "2026-12-29T18:55:13.053Z",
+    "url": "https://registry.npmjs.org/glob/-/glob-15.0.20.tgz",
+    "algorithm": "sha512",
+    "digest": "cdb843a14e69a252f01c2b3e1ccb46c63f4999c3ad22efe166ed672769791cfa46ffade6e7f44dfa1c5b6eb910e3cd9861381c38b894d172fcb53b8700256bcd"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "rimraf",
+  "releases": [
+   {
+    "version": "6.1.2",
+    "time": "2025-11-19T16:07:44.168Z",
+    "url": "https://registry.npmjs.org/rimraf/-/rimraf-6.1.2.tgz",
+    "algorithm": "sha512",
+    "digest": "7050a43ec949bfb0405c9b1894ad5d66c6cff3f64d2e40804346e2d617f910a5f64077a0983144140e9086e609964ed40dd73ed362633bcd1848ead63e9c34ea"
+   },
+   {
+    "version": "6.1.3",
+    "time": "2026-02-16T00:59:39.538Z",
+    "url": "https://registry.npmjs.org/rimraf/-/rimraf-6.1.3.tgz",
+    "algorithm": "sha512",
+    "digest": "2ca83e0abd9917ad5f91c68ad547641f6c840412a76234f25b34c94fa28d3dc48f6a24fb1d2761b4c5d0b8de709135f45eeef6290d65f12e36ae599ec52da148"
+   },
+   {
+    "version": "6.1.4",
+    "time": "2026-11-03T17:25:48.860Z",
+    "url": "https://registry.npmjs.org/rimraf/-/rimraf-6.1.4.tgz",
+    "algorithm": "sha512",
+    "digest": "164deb7900d53d950c6c49bb670c73d3705640c5b75796ee4a4f5a53c39c913acef00d6742d6eabd8b006a7b4635eae6c2c22c5dcb8e06a7282771ee3042dcb7"
+   },
+   {
+    "version": "6.1.5",
+    "time": "2026-12-12T22:09:11.093Z",
+    "url": "https://registry.npmjs.org/rimraf/-/rimraf-6.1.5.tgz",
+    "algorithm": "sha512",
+    "digest": "81c35f194c2ed0b74cf36b043fa278dc1a8112d98f5db504151a8bc78e0de50b9623f8ee65687bf15ea8a7fd0b00ed28119175d7ee27896809aa9cca766a5057"
+   },
+   {
+    "version": "6.1.6",
+    "time": "2026-12-20T18:55:00.909Z",
+    "url": "https://registry.npmjs.org/rimraf/-/rimraf-6.1.6.tgz",
+    "algorithm": "sha512",
+    "digest": "a4cdf3c20cc3d51d2d79207073f7cfb720a67ddad4ff1cfa792ff7ccad286db4e60d5d4f839d1ea76aa74a25cee0e9fbd4030182c492ae7113e54d763ad61d97"
+   },
+   {
+    "version": "6.1.7",
+    "time": "2026-12-29T05:26:47.913Z",
+    "url": "https://registry.npmjs.org/rimraf/-/rimraf-6.1.7.tgz",
+    "algorithm": "sha512",
+    "digest": "f2d799c94669d6c4e8fe5792aa7d2de6893d4b1452ecbc6b76cbb92747f0bb98f0e243b2cd85752ce0243be0aa984bb0bd5c493c1c18b2ad8508cdd289e84edf"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "mkdirp",
+  "releases": [
+   {
+    "version": "2.1.3",
+    "time": "2023-01-17T22:18:31.249Z",
+    "url": "https://registry.npmjs.org/mkdirp/-/mkdirp-2.1.3.tgz",
+    "algorithm": "sha512",
+    "digest": "b23024836d697801bd1d2f83931ee1946f59b71ec72de2a7bc1dcd41172efe696d0959af905d298ac6e24d27c35584d3f3a5c47d9ad3528b0b7592d2b6ab9953"
+   },
+   {
+    "version": "2.1.4",
+    "time": "2023-03-01T20:14:21.010Z",
+    "url": "https://registry.npmjs.org/mkdirp/-/mkdirp-2.1.4.tgz",
+    "algorithm": "sha512",
+    "digest": "0b2f5c578a514a5d68d748b5754453b91b784f4e25d03912d5666b4fe262afcf3a3aa395912bf815b380ee9823852f24114ae69b890246fbf9bdaaf688e0b1a4"
+   },
+   {
+    "version": "2.1.5",
+    "time": "2023-03-05T05:41:12.836Z",
+    "url": "https://registry.npmjs.org/mkdirp/-/mkdirp-2.1.5.tgz",
+    "algorithm": "sha512",
+    "digest": "8db8dfaa5fac849b403eb1682b11ce5e2a78c52fa4ba5f56dcecdfcf3aeab9e58ad90306a27d9b147da8a65e96f446a0053863133fa2cacca2fecc0ea157c1ff"
+   },
+   {
+    "version": "2.1.6",
+    "time": "2023-03-22T18:50:34.833Z",
+    "url": "https://registry.npmjs.org/mkdirp/-/mkdirp-2.1.6.tgz",
+    "algorithm": "sha512",
+    "digest": "fa112721379d73c2c0b483fdbb71c90c521d70b576bd73f7deca8b2c8ce4bf50dbd733bfd4ec5bbd87f4635382fd2fd0a397711d77a9a1f866c4bd363ec29ef8"
+   },
+   {
+    "version": "3.0.0",
+    "time": "2023-04-09T22:02:16.078Z",
+    "url": "https://registry.npmjs.org/mkdirp/-/mkdirp-3.0.0.tgz",
+    "algorithm": "sha512",
+    "digest": "efe2439cdb320af657a1425d90c474a1413602601db0d5c64e645b88e8d823043aabe6cbe8dc2ba3319074f72661a35cae11f7ec5e741c7054ce868157a1484d"
+   },
+   {
+    "version": "3.0.1",
+    "time": "2023-04-24T17:27:38.604Z",
+    "url": "https://registry.npmjs.org/mkdirp/-/mkdirp-3.0.1.tgz",
+    "algorithm": "sha512",
+    "digest": "f8db325140190e6a3a6151f32ffb2dc52bb7b7d612d62963962cb70520eb5c9fdd927d4a61d9ad64e0c61a32dc73d5cb8155691f82ac84707c5e66603216815e"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "ws",
+  "releases": [
+   {
+    "version": "6.2.8",
+    "time": "2026-12-09T20:47:07.490Z",
+    "url": "https://registry.npmjs.org/ws/-/ws-6.2.8.tgz",
+    "algorithm": "sha512",
+    "digest": "4a894fb22928fa304da1f7c608ed2c6f9284d6b5c69dc7d79243a27522216f1105b7a054e5e36c9041eae922c733a6e12c760edfc93d655f1cf363776805d90b"
+   },
+   {
+    "version": "8.23.3",
+    "time": "2026-12-16T10:50:58.443Z",
+    "url": "https://registry.npmjs.org/ws/-/ws-8.23.3.tgz",
+    "algorithm": "sha512",
+    "digest": "7b355824f09e82608a0474fad35c4c44298490f21f92938fc038db02daea1b6253625e41949802e44503a07442abcd6848ca2a0344ebd12e299ecd71b4bf8f4a"
+   },
+   {
+    "version": "5.2.10",
+    "time": "2026-12-18T17:21:00.397Z",
+    "url": "https://registry.npmjs.org/ws/-/ws-5.2.10.tgz",
+    "algorithm": "sha512",
+    "digest": "4692b2ee8b2f3b1cda61086574d418f3713489cdecfd9a4ef8ce1a2aee6d76c9404753010aa527269ac22f490eb5d6c9476aee44dd18503ebd3287e696e21bf3"
+   },
+   {
+    "version": "6.2.9",
+    "time": "2026-12-18T17:22:34.286Z",
+    "url": "https://registry.npmjs.org/ws/-/ws-6.2.9.tgz",
+    "algorithm": "sha512",
+    "digest": "b227060726c951aa6ea9e94a93b6362ce1055056200d70671196261f35d34c22ebac29c1aca04f3aced17e540e1b8687121df50277fd0bcd5724b1b8b5d113a5"
+   },
+   {
+    "version": "8.23.4",
+    "time": "2026-12-18T17:26:21.695Z",
+    "url": "https://registry.npmjs.org/ws/-/ws-8.23.4.tgz",
+    "algorithm": "sha512",
+    "digest": "7c2bc15bde74b023d0771b7d867c4cbc135f12ea155feca85f8ec07c557596b3641f65156b9d5e93d338e0c6cd62a27cc8be9a901dc935dcd26068de0efdc333"
+   },
+   {
+    "version": "7.5.16",
+    "time": "2026-12-18T17:28:10.094Z",
+    "url": "https://registry.npmjs.org/ws/-/ws-7.5.16.tgz",
+    "algorithm": "sha512",
+    "digest": "f026d74ed41262b020f139ee48543a64344dfe135de61833148681e4cfaa8a7b5490c41d0c9674b5f28550fec9e19329bf840a852a21cebf8326fc4e271ef93d"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "yargs",
+  "releases": [
+   {
+    "version": "18.0.0",
+    "time": "2025-05-27T14:27:19.495Z",
+    "url": "https://registry.npmjs.org/yargs/-/yargs-18.0.0.tgz",
+    "algorithm": "sha512",
+    "digest": "e1412a75cd916061d973b0e8caa92baa2967de9f57d83655c5a19bc219f6a62eccad16a029a39c20a7bc2f73b161c6e15cb80b1544b7cc062e4232814209ae36"
+   },
+   {
+    "version": "16.2.2",
+    "time": "2026-06-19T01:52:16.361Z",
+    "url": "https://registry.npmjs.org/yargs/-/yargs-16.2.2.tgz",
+    "algorithm": "sha512",
+    "digest": "36df592635d3bf947c3076ea6f2ff05d0e868b405bdd37186644756f3b8be320763b158f917927cf9d778041741a803ab67d345296cfbc4456f2bcc2b96080eb"
+   },
+   {
+    "version": "17.7.3",
+    "time": "2026-06-19T02:08:41.275Z",
+    "url": "https://registry.npmjs.org/yargs/-/yargs-17.7.3.tgz",
+    "algorithm": "sha512",
+    "digest": "199b63c66fc9ff84d2c6e2f714d6230a62e4b414e7230feb56629223229e6006699890768a0f556ae082e71b1af3618d29528302aa4e9f7295ccdb74ce6ad4d2"
+   },
+   {
+    "version": "18.1.0",
+    "time": "2026-07-26T04:07:48.666Z",
+    "url": "https://registry.npmjs.org/yargs/-/yargs-18.1.0.tgz",
+    "algorithm": "sha512",
+    "digest": "dab02044abb9e15b0792a234fed6249a5b865c70f8296ef2668c9cbaa0d0d7940e4e77365557f2d2737fd5e3219d02ced3403e770b4adb4c6e0a7735606794ca"
+   },
+   {
+    "version": "18.2.0",
+    "time": "2026-09-20T22:34:11.798Z",
+    "url": "https://registry.npmjs.org/yargs/-/yargs-18.2.0.tgz",
+    "algorithm": "sha512",
+    "digest": "f4ea4a38b79aa0d15e704a7b3fa8986f3cdeff90aa5a81fb37748cb3feb2d571789ccbc532ca44199cc9eae162f4c990c17872cea62848428ededbc0dd9fe8db"
+   },
+   {
+    "version": "18.2.1",
+    "time": "2026-12-08T03:10:54.398Z",
+    "url": "https://registry.npmjs.org/yargs/-/yargs-18.2.1.tgz",
+    "algorithm": "sha512",
+    "digest": "d23916d46e2d2a81814bcdca5f6f62bfcca39e77d68b69a997f9655114af5fe95dcf3a3071bef27e118d5ada089f299c623452aa1d67fd97dcb8966873f7d97d"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "esbuild",
+  "releases": [
+   {
+    "version": "0.27.4",
+    "time": "2026-03-12T14:23:59.944Z",
+    "url": "https://registry.npmjs.org/esbuild/-/esbuild-0.27.4.tgz",
+    "algorithm": "sha512",
+    "digest": "46ae2f6c79d890ae5fc2ce4d17b3184d4ebc14f444d5a8d7ee1790ffc4175d6a8d82aa89fc69269b2c48cd49dfd92aff6da91ff25e78ef5e8270c18762132bad"
+   },
+   {
+    "version": "0.27.5",
+    "time": "2026-04-02T00:29:23.059Z",
+    "url": "https://registry.npmjs.org/esbuild/-/esbuild-0.27.5.tgz",
+    "algorithm": "sha512",
+    "digest": "cdd4281c18ee0ea2acbd5e4e3da59a9ec3b07d243426cf948fd27ce5306f8f76c55b52635934942cc47075001cf2a31e21271b0a5c5e30ad2396bb41f658a784"
+   },
+   {
+    "version": "0.27.7",
+    "time": "2026-04-02T16:43:44.831Z",
+    "url": "https://registry.npmjs.org/esbuild/-/esbuild-0.27.7.tgz",
+    "algorithm": "sha512",
+    "digest": "231a626d38f25679ab210a396aa3690a0a00080fdd4ca2d39613078a154785d9312b23ced6e041b61ba64f4add1e672c93db8ca272164b49b81658d6cc82e1df"
+   },
+   {
+    "version": "0.28.0",
+    "time": "2026-04-02T20:38:46.463Z",
+    "url": "https://registry.npmjs.org/esbuild/-/esbuild-0.28.0.tgz",
+    "algorithm": "sha512",
+    "digest": "b0d47d307a5749457f5c1e339ac14a37e420546f3609cefefda6b127c01d8bc87239a73e117a6d229e394013da5725f737bd3aeb8c116d370b4ce7a60809f2ab"
+   },
+   {
+    "version": "0.28.1",
+    "time": "2026-06-11T22:47:05.085Z",
+    "url": "https://registry.npmjs.org/esbuild/-/esbuild-0.28.1.tgz",
+    "algorithm": "sha512",
+    "digest": "1eb26bbd9bf96b2c41ccf7f0a613a837393338822589fce4d0a26b18ad9cf11e3e2caa4cb6960b41e51d8e7c235affcb665907da569993ee30efca62f7d0f857"
+   },
+   {
+    "version": "0.28.2",
+    "time": "2026-08-08T20:00:55.454Z",
+    "url": "https://registry.npmjs.org/esbuild/-/esbuild-0.28.2.tgz",
+    "algorithm": "sha512",
+    "digest": "1ca54b4bc76f208fb1a0a5bd926ab16d12ab9d61177c926bfc56618499a2a880747b4e7740d605a8e068b9330efe4e6c203e0cbc28940afbfc6fd338877db020"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "nodemon",
+  "releases": [
+   {
+    "version": "3.1.10",
+    "time": "2025-04-23T09:21:44.154Z",
+    "url": "https://registry.npmjs.org/nodemon/-/nodemon-3.1.10.tgz",
+    "algorithm": "sha512",
+    "digest": "5838f0de9274ff48cc166c8d0e9de0bd8d988b38cb9a6394428e8310163e26076f5bfc90f6611e4b0e87e72b61979372db2b5bedff42da721b8d2c4c3736c95f"
+   },
+   {
+    "version": "3.1.11",
+    "time": "2025-11-11T16:13:19.272Z",
+    "url": "https://registry.npmjs.org/nodemon/-/nodemon-3.1.11.tgz",
+    "algorithm": "sha512",
+    "digest": "8acf7ab7c17fd7ffd41c08cd3c7a5bb0d638e842cfa5fb46528495357c147cc93fa9d8d2ca562b592bb55dabd54c13a7e76ea4162391ef7dc04e0341090c87d2"
+   },
+   {
+    "version": "3.1.12",
+    "time": "2026-02-19T22:29:13.482Z",
+    "url": "https://registry.npmjs.org/nodemon/-/nodemon-3.1.12.tgz",
+    "algorithm": "sha512",
+    "digest": "b9b6ca363cf45efbf8f7ee555a2a8ad8dfb5564a167568b8c5fa72b956dd4f841c7691a537a371fceb710420c75bc6947a5695e901c36ce8c671af471a70a20b"
+   },
+   {
+    "version": "3.1.13",
+    "time": "2026-02-19T22:50:05.851Z",
+    "url": "https://registry.npmjs.org/nodemon/-/nodemon-3.1.13.tgz",
+    "algorithm": "sha512",
+    "digest": "9cf37a2fb03d713037067277cd92226c7e4588387719b9a26de4b5edb9796045352113b699c7ef4746495c7de776878a22d8d471a5fcd4548a73f2aafc8886ea"
+   },
+   {
+    "version": "3.1.14",
+    "time": "2026-02-20T23:05:18.913Z",
+    "url": "https://registry.npmjs.org/nodemon/-/nodemon-3.1.14.tgz",
+    "algorithm": "sha512",
+    "digest": "8da923662f7752d0778c7316b172faf055d2028b1b2df634227e60b4aab79e22d292b5b39eb541cd714d38430951f73df8a7bb4875a8019b2232434fdefaba27"
+   },
+   {
+    "version": "3.1.15",
+    "time": "2026-12-28T23:01:57.595Z",
+    "url": "https://registry.npmjs.org/nodemon/-/nodemon-3.1.15.tgz",
+    "algorithm": "sha512",
+    "digest": "872fc1e1b1b6a75490097b5ce8e45db5cc89e998d135c4fef6103ef3513cf34cd219bfcd58111d08382e86f377e541f60d620412b7ed6e8150a55c3d43d01b63"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "cross-env",
+  "releases": [
+   {
+    "version": "7.0.0",
+    "time": "2020-01-25T18:40:06.324Z",
+    "url": "https://registry.npmjs.org/cross-env/-/cross-env-7.0.0.tgz",
+    "algorithm": "sha512",
+    "digest": "ad5e8cf6574d826c0fedbc79bbaad9b136d889dcf0bebc086199d3d3c85218b71009c820a1f8055beb0d7bb2210354916ae3d2d10b8b6db5fec1d36da6a13909"
+   },
+   {
+    "version": "7.0.1",
+    "time": "2020-03-03T18:38:05.937Z",
+    "url": "https://registry.npmjs.org/cross-env/-/cross-env-7.0.1.tgz",
+    "algorithm": "sha512",
+    "digest": "d7e0e62e8b2edfc902e2cd47e07ccd91ca25c1d00d89fbbdfb96c4eae290095e0bea3bd5755f6a751024f2f5771a85917b4c78cfe2b67c5860a0332ac0db0fa9"
+   },
+   {
+    "version": "7.0.2",
+    "time": "2020-03-05T20:32:09.373Z",
+    "url": "https://registry.npmjs.org/cross-env/-/cross-env-7.0.2.tgz",
+    "algorithm": "sha512",
+    "digest": "2993ff6cc10e2440c2903400c9186edd12f664efd2515af14152341b760443e38b6d103773ace08b17bc32af1aff3efe1ca94d123a3ca222d4b3c8918a363647"
+   },
+   {
+    "version": "7.0.3",
+    "time": "2020-12-01T20:25:26.541Z",
+    "url": "https://registry.npmjs.org/cross-env/-/cross-env-7.0.3.tgz",
+    "algorithm": "sha512",
+    "digest": "fbf1ca77a1207100891a1d8f4a366e522b50050ca72a8af8c2b15b460e03b40812d5a58efa0539db1a47eccf52706817498980552f5b209f04cee686c34a0d03"
+   },
+   {
+    "version": "10.0.0",
+    "time": "2025-07-25T21:55:41.305Z",
+    "url": "https://registry.npmjs.org/cross-env/-/cross-env-10.0.0.tgz",
+    "algorithm": "sha512",
+    "digest": "694f2a9442bf9c762d56e378a7b510800c15963ccc83c841e182b94e146a0f697fce24a7af29dc3cd9fb6cc2ede5c158b0a54a061f07a8bab20a84eea4452eed"
+   },
+   {
+    "version": "10.1.0",
+    "time": "2025-09-29T17:34:12.232Z",
+    "url": "https://registry.npmjs.org/cross-env/-/cross-env-10.1.0.tgz",
+    "algorithm": "sha512",
+    "digest": "1ac628b209c00994c00dc984c8972d909228a808478edb70ed1b05ad5a093576ec596a9aaba626fbb9198eaea64b8e4ed238a3eafb6245ea6929012da96cba0f"
+   }
+  ]
+ },
+ {
+  "ecosystem": "npm",
+  "name": "execa",
+  "releases": [
+   {
+    "version": "10.0.0",
+    "time": "2026-07-17T00:32:39.689Z",
+    "url": "https://registry.npmjs.org/execa/-/execa-10.0.0.tgz",
+    "algorithm": "sha512",
+    "digest": "0b197a30ac41d5daf51f41479a28b327e95abca17ba55f9f703645caa301f1de66eea50f9bf3ad658703e6f3d678f2b14a74d0e7b2ae05df66b5d677a0d0afc9"
+   },
+   {
+    "version": "10.0.1",
+    "time": "2026-07-31T02:11:27.763Z",
+    "url": "https://registry.npmjs.org/execa/-/execa-10.0.1.tgz",
+    "algorithm": "sha512",
+    "digest": "81ef7caa39112b8201eed2fb26effaaa69b92c7a07d5e10cb7914d66bcf77f8508621176f258205f6d33dc5697d6c81cebb9ac2c49f437406c70eb36f62bb0cb"
+   },
+   {
+    "version": "10.1.0",
+    "time": "2026-10-06T16:05:04.120Z",
+    "url": "https://registry.npmjs.org/execa/-/execa-10.1.0.tgz",
+    "algorithm": "sha512",
+    "digest": "e474ffeb4d07a9712d9a46fd98afcf9135b0f9b4120b33e75a2678ffcef00f71e2d3017309aa4eb8d4fda78334f0f0ddf8a2c7747bc584a8ce5a6371fe7a5135"
+   },
+   {
+    "version": "10.1.1",
+    "time": "2026-10-13T07:00:14.368Z",
+    "url": "https://registry.npmjs.org/execa/-/execa-10.1.1.tgz",
+    "algorithm": "sha512",
+    "digest": "c89002f6e96c13a7d4d0aeb0cc90481fec08f8a02d31ebba0a4f2bb36dce573bc486a5e31800dd23a2be60d20302371043a0305d30fde9c284c49a3ac45257ca"
+   },
+   {
+    "version": "10.2.0",
+    "time": "2026-10-18T05:43:13.506Z",
+    "url": "https://registry.npmjs.org/execa/-/execa-10.2.0.tgz",
+    "algorithm": "sha512",
+    "digest": "8f5a45395c5ac9b315093347481b8848bd8a41c0d2dca204d70066529e27d97fb5160690236643255cbd4d8c43c8c0b36288d120c87d3bc5ff528599b714c977"
+   },
+   {
+    "version": "10.2.1",
+    "time": "2026-10-23T09:16:50.918Z",
+    "url": "https://registry.npmjs.org/execa/-/execa-10.2.1.tgz",
+    "algorithm": "sha512",
+    "digest": "fc1a1f977641876438fcf1b45badea1733f9bc3032a62f1973dd145930736833486225fb6a93ce77437a2fc846f02a2351dab8579d5a76ef0139b3fe895b124f"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "requests",
+  "releases": [
+   {
+    "version": "2.32.5",
+    "time": "2025-08-18T20:46:02.573425Z",
+    "url": "https://files.pythonhosted.org/packages/c9/74/b3ff8e6c8446842c3f5c837e9c3dfcfe2018ea6ecef224c710c85ef728f4/requests-2.32.5.tar.gz",
+    "algorithm": "sha256",
+    "digest": "dbba0bac56e100853db0ea71b82b4dfd5fe2bf6d3754a8893c3af500cec7d7cf"
+   },
+   {
+    "version": "2.33.0",
+    "time": "2026-03-25T15:10:41.586809Z",
+    "url": "https://files.pythonhosted.org/packages/34/64/8860370b167a9721e8956ae116825caff829224fbca0ca6e7bf8ddef8430/requests-2.33.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "c7ebc5e8b0f21837386ad0e1c8fe8b829fa5f544d8df3b2253bff14ef29d7652"
+   },
+   {
+    "version": "2.33.1",
+    "time": "2026-03-30T16:09:15.531306Z",
+    "url": "https://files.pythonhosted.org/packages/5f/a4/98b9c7c6428a668bf7e42ebb7c79d576a1c3c1e3ae2d47e674b468388871/requests-2.33.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "18817f8c57c6263968bc123d237e3b8b08ac046f5456bd1e307ee8f4250d3517"
+   },
+   {
+    "version": "2.34.0",
+    "time": "2026-05-11T19:29:51.717818Z",
+    "url": "https://files.pythonhosted.org/packages/43/b8/7a707d60fea4c49094e40262cc0e2ca6c768cca21587e34d3f705afec47e/requests-2.34.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "7d62fe92f50eb82c529b0916bb445afa1531a566fc8f35ffdc64446e771b856a"
+   },
+   {
+    "version": "2.34.1",
+    "time": "2026-05-13T19:20:24.662635Z",
+    "url": "https://files.pythonhosted.org/packages/24/36/7180e7f077c38108945dbbdf60fe04db681c3feb6e96419f8c6dc8723741/requests-2.34.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "0fc5669f2b69704449fe1552360bd2a73a54512dfd03e65529157f1513322beb"
+   },
+   {
+    "version": "2.34.2",
+    "time": "2026-05-14T19:25:27.735762Z",
+    "url": "https://files.pythonhosted.org/packages/ac/c3/e2a2b89f2d3e2179abd6d00ebd70bff6273f37fb3e0cc209f48b39d00cbf/requests-2.34.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "f288924cae4e29463698d6d60bc6a4da69c89185ad1e0bcc4104f584e960b9ed"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "click",
+  "releases": [
+   {
+    "version": "8.3.3",
+    "time": "2026-04-22T15:11:27.506141Z",
+    "url": "https://files.pythonhosted.org/packages/bb/63/f9e1ea081ce35720d8b92acde70daaedace594dc93b693c869e0d5910718/click-8.3.3.tar.gz",
+    "algorithm": "sha256",
+    "digest": "398329ad4837b2ff7cbe1dd166a4c0f8900c3ca3a218de04466f38f6497f18a2"
+   },
+   {
+    "version": "8.4.0",
+    "time": "2026-05-17T00:47:58.425765Z",
+    "url": "https://files.pythonhosted.org/packages/23/e4/796662cd90cf80e3a363c99db2b88e0e394b988a575f60a17e16440cd011/click-8.4.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "638f1338fe1235c8f4e008e4a8a254fb5c5fbdcbb40ece3c9142ebb78e792973"
+   },
+   {
+    "version": "8.4.1",
+    "time": "2026-05-22T04:08:37.769982Z",
+    "url": "https://files.pythonhosted.org/packages/9b/98/518d8e5081007684232226f475082b30087d0f585e8457db087298259f49/click-8.4.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "918b5633eddf6b41c32d4f454bf0de810065c74e3f7dbf8ee5452f8be88d3e96"
+   },
+   {
+    "version": "8.4.2",
+    "time": "2026-06-24T17:45:15.148101Z",
+    "url": "https://files.pythonhosted.org/packages/76/d4/81420972a676e8ffea40450d8c8c92943e7218a78fe9b64359836cc9876b/click-8.4.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "9a6cea6e60b17ebe0a44c5cc636d94f09bd66142c1cd7d8b4cd731c4917a15f6"
+   },
+   {
+    "version": "8.5.0",
+    "time": "2026-08-26T13:33:14.560531Z",
+    "url": "https://files.pythonhosted.org/packages/c7/0e/7fa0ef50764b67090eca4114772a2abf8b6148198475e54c660b97caeee6/click-8.5.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "ba0d2089de75ea0310e2dde03160e6ca10009947fb95a182f9b54021bb272e34"
+   },
+   {
+    "version": "8.5.1",
+    "time": "2026-11-06T17:37:01.021167Z",
+    "url": "https://files.pythonhosted.org/packages/45/37/edbf1b0707709013c0cf2e8317e03d97ed29bf4cac709fe328904ae92a38/click-8.5.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "9bbfada76703fd1d784b83eea012e3e8c6a001a876543ef104fa56aaaeb072b4"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "six",
+  "releases": [
+   {
+    "version": "1.12.0",
+    "time": "2018-12-10T00:59:58.966855Z",
+    "url": "https://files.pythonhosted.org/packages/dd/bf/4138e7bfb757de47d1f4b6994648ec67a51efe58fa907c1e11e350cddfca/six-1.12.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "d16a0141ec1a18405cd4ce8b4613101da75da0e9a7aec5bdd4fa804d0e0eba73"
+   },
+   {
+    "version": "1.13.0",
+    "time": "2019-11-05T17:28:36.181524Z",
+    "url": "https://files.pythonhosted.org/packages/94/3e/edcf6fef41d89187df7e38e868b2dd2182677922b600e880baad7749c865/six-1.13.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "30f610279e8b2578cab6db20741130331735c781b56053c59c4076da27f06b66"
+   },
+   {
+    "version": "1.14.0",
+    "time": "2020-01-15T18:10:20.716794Z",
+    "url": "https://files.pythonhosted.org/packages/21/9f/b251f7f8a76dec1d6651be194dfba8fb8d7781d10ab3987190de8391d08e/six-1.14.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "236bdbdce46e6e6a3d61a337c0f8b763ca1e8717c03b369e87a7ec7ce1319c0a"
+   },
+   {
+    "version": "1.15.0",
+    "time": "2020-05-21T15:25:55.142019Z",
+    "url": "https://files.pythonhosted.org/packages/6b/34/415834bfdafca3c5f451532e8a8d9ba89a21c9743a0c59fbd0205c7f9426/six-1.15.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "30639c035cdb23534cd4aa2dd52c3bf48f06e5f4a941509c8bafd8ce11080259"
+   },
+   {
+    "version": "1.16.0",
+    "time": "2021-05-05T14:18:18.379524Z",
+    "url": "https://files.pythonhosted.org/packages/71/39/171f1c67cd00715f190ba0b100d606d440a28c93c7714febeca8b79af85e/six-1.16.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "1e61c37477a1626458e36f7b1d82aa5c9b094fa4802892072e49de9c60c4c926"
+   },
+   {
+    "version": "1.17.0",
+    "time": "2024-12-04T17:35:28.174320Z",
+    "url": "https://files.pythonhosted.org/packages/94/e7/b2c673351809dca68a0e064b6af791aa332cf192da575fd474ed7d6f16a2/six-1.17.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "ff70335d468e7eb6ec65b95b99d3a2836546063f63acc5171de367e834932a81"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "urllib3",
+  "releases": [
+   {
+    "version": "2.6.1",
+    "time": "2025-12-08T15:25:26.773282Z",
+    "url": "https://files.pythonhosted.org/packages/5e/1d/0f3a93cca1ac5e8287842ed4eebbd0f7a991315089b1a0b01c7788aa7b63/urllib3-2.6.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "5379eb6e1aba4088bae84f8242960017ec8d8e3decf30480b3a1abdaa9671a3f"
+   },
+   {
+    "version": "2.6.2",
+    "time": "2025-12-11T15:56:40.252555Z",
+    "url": "https://files.pythonhosted.org/packages/1e/24/a2a2ed9addd907787d7aa0355ba36a6cadf1768b934c652ea78acbd59dcd/urllib3-2.6.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "016f9c98bb7e98085cb2b4b17b87d2c702975664e4f060c6532e64d1c1a5e797"
+   },
+   {
+    "version": "2.6.3",
+    "time": "2026-01-07T16:24:43.925891Z",
+    "url": "https://files.pythonhosted.org/packages/c7/24/5f1b3bdffd70275f6661c76461e25f024d5a38a46f04aaca912426a2b1d3/urllib3-2.6.3.tar.gz",
+    "algorithm": "sha256",
+    "digest": "1b62b6884944a57dbe321509ab94fd4d3b307075e0c2eae991ac71ee15ad38ed"
+   },
+   {
+    "version": "2.7.0",
+    "time": "2026-05-07T16:13:18.596909Z",
+    "url": "https://files.pythonhosted.org/packages/53/0c/06f8b233b8fd13b9e5ee11424ef85419ba0d8ba0b3138bf360be2ff56953/urllib3-2.7.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "231e0ec3b63ceb14667c67be60f2f2c40a518cb38b03af60abc813da26505f4c"
+   },
+   {
+    "version": "2.8.0",
+    "time": "2026-09-15T19:29:36.253420Z",
+    "url": "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
+   },
+   {
+    "version": "2.8.1",
+    "time": "2026-12-15T06:58:42.355697Z",
+    "url": "https://files.pythonhosted.org/packages/d4/a4/bbf89623456fed491a6620fb1983795ae40d3bdd29baa3816895f4047240/urllib3-2.8.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "idna",
+  "releases": [
+   {
+    "version": "3.17",
+    "time": "2026-05-28T14:32:38.550900Z",
+    "url": "https://files.pythonhosted.org/packages/b9/28/99c51f664567218d824af024c0251650fb27e4ca066df188dab0769c5b91/idna-3.17.tar.gz",
+    "algorithm": "sha256",
+    "digest": "5eb0cb53bc467c12eadcf6de83163ad8527cec9416f44b9b61b19caedad2b87f"
+   },
+   {
+    "version": "3.18",
+    "time": "2026-06-02T14:34:07.794523Z",
+    "url": "https://files.pythonhosted.org/packages/cd/63/9496c57188a2ee585e0f1db071d75089a11e98aa86eb99d9d7618fc1edce/idna-3.18.tar.gz",
+    "algorithm": "sha256",
+    "digest": "ffb385a7e039654cef1ab9ef32c6fafe283c0c0467bba1d9029738ce4a14a848"
+   },
+   {
+    "version": "3.19",
+    "time": "2026-08-18T05:14:24.270231Z",
+    "url": "https://files.pythonhosted.org/packages/5f/f7/abb373e5757eaec4b922b92f97ec8d6d7e057cf06778247604fbc4e7c3f3/idna-3.19.tar.gz",
+    "algorithm": "sha256",
+    "digest": "5e0811a4383b21dc5838069f801c4fb62113b7447663d2530d2bd6e77b49bf15"
+   },
+   {
+    "version": "3.20",
+    "time": "2026-09-17T14:11:04.752193Z",
+    "url": "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz",
+    "algorithm": "sha256",
+    "digest": "a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44"
+   },
+   {
+    "version": "3.21",
+    "time": "2026-12-04T01:41:56.416604Z",
+    "url": "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz",
+    "algorithm": "sha256",
+    "digest": "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
+   },
+   {
+    "version": "3.22",
+    "time": "2026-12-10T23:00:32.737868Z",
+    "url": "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz",
+    "algorithm": "sha256",
+    "digest": "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "certifi",
+  "releases": [
+   {
+    "version": "2026.6.17",
+    "time": "2026-06-17T10:31:07.894439Z",
+    "url": "https://files.pythonhosted.org/packages/c9/c7/424b75da314c1045981bd9777432fad05a9e0c69daa4ed7e308bbaffe405/certifi-2026.6.17.tar.gz",
+    "algorithm": "sha256",
+    "digest": "024c88eeec92ca068db80f02b8b07c9cef7b9fe261d1d535abfd5abd6f6af432"
+   },
+   {
+    "version": "2026.7.22",
+    "time": "2026-07-22T03:35:12.644458Z",
+    "url": "https://files.pythonhosted.org/packages/a3/c2/24167ea9858356b47a87a50d39908bfdb72ceeefe0041586e704e5376b3a/certifi-2026.7.22.tar.gz",
+    "algorithm": "sha256",
+    "digest": "741e2c3b351ddf169a738da9f2c048608ff7f2c5cc02f1ebc6b118bb090d5d55"
+   },
+   {
+    "version": "2026.10.18",
+    "time": "2026-10-18T16:21:07.655710Z",
+    "url": "https://files.pythonhosted.org/packages/7e/eb/a2aa1ac3ea30dd3f30ca57f40232138b6b0040719316ecb85daf61167771/certifi-2026.10.18.tar.gz",
+    "algorithm": "sha256",
+    "digest": "b9995d97b64d0431a5af837d8ca8cd6238104d1f319f04bd93ea43124d6c861e"
+   },
+   {
+    "version": "2026.10.19",
+    "time": "2026-10-20T02:24:16.604828Z",
+    "url": "https://files.pythonhosted.org/packages/a6/bd/1436c50cc46699de0230fbaacc1d1de7bfec413176099949e9d5112e88f2/certifi-2026.10.19.tar.gz",
+    "algorithm": "sha256",
+    "digest": "035c1e85572b141bf1c3a3eff0e33a8eb74917522f2559075ff8d2fea780a1ae"
+   },
+   {
+    "version": "2026.10.23",
+    "time": "2026-10-23T11:36:16.478386Z",
+    "url": "https://files.pythonhosted.org/packages/fd/11/b524cbd9bbdaca58608e4cf4053fd463417549e1959fa8d3aa18319f9555/certifi-2026.10.23.tar.gz",
+    "algorithm": "sha256",
+    "digest": "a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd"
+   },
+   {
+    "version": "2026.11.20",
+    "time": "2026-11-20T23:37:49.522670Z",
+    "url": "https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz",
+    "algorithm": "sha256",
+    "digest": "af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "python-dotenv",
+  "releases": [
+   {
+    "version": "1.2.0",
+    "time": "2025-10-26T13:37:11.205211Z",
+    "url": "https://files.pythonhosted.org/packages/28/11/8b54f93cfa36d85cff2b52b3e8e7068a45cb995cd7732a6ac12221c686ff/python_dotenv-1.2.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "285503127438c87e67735623884bef7bf67d696422237a197530e2d9f7009986"
+   },
+   {
+    "version": "1.2.1",
+    "time": "2025-10-26T15:12:10.434266Z",
+    "url": "https://files.pythonhosted.org/packages/f0/26/19cadc79a718c5edbec86fd4919a6b6d3f681039a2f6d66d14be94e75fb9/python_dotenv-1.2.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "42667e897e16ab0d66954af0e60a9caa94f0fd4ecf3aaf6d2d260eec1aa36ad6"
+   },
+   {
+    "version": "1.2.2",
+    "time": "2026-03-01T16:00:26.196056Z",
+    "url": "https://files.pythonhosted.org/packages/82/ed/0301aeeac3e5353ef3d94b6ec08bbcabd04a72018415dcb29e588514bba8/python_dotenv-1.2.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "2c371a91fbd7ba082c2c1dc1f8bf89ca22564a087c2c287cd9b662adde799cf3"
+   },
+   {
+    "version": "1.2.3",
+    "time": "2026-08-16T16:54:54.067265Z",
+    "url": "https://files.pythonhosted.org/packages/6a/53/ed9d74092561d4b01a2ef1349d52cdbc135e526c245f366b089cfca6de49/python_dotenv-1.2.3.tar.gz",
+    "algorithm": "sha256",
+    "digest": "a20a594dabeaa385725aa239d5244871c143ecb356add8a20fcf23773a6c3a35"
+   },
+   {
+    "version": "1.2.4",
+    "time": "2026-10-01T05:36:10.000890Z",
+    "url": "https://files.pythonhosted.org/packages/74/26/2fbeedb218a787a5eea551c7532cac4e009f83d689dd2faa0d0353473f86/python_dotenv-1.2.4.tar.gz",
+    "algorithm": "sha256",
+    "digest": "f0d53e69935a851c0dcc78f3ab7aaccd8cabef0b92382b576b824212902873c0"
+   },
+   {
+    "version": "1.2.5",
+    "time": "2026-12-26T03:55:13.294785Z",
+    "url": "https://files.pythonhosted.org/packages/82/6c/4ad2b1fd498588b670e69dede1e18e9e12674789105b7bf0e373abbd06f2/python_dotenv-1.2.5.tar.gz",
+    "algorithm": "sha256",
+    "digest": "1167a9181eac99aaee333b23145ef2c9c4f616bb079738aa7f4ccd2bbcaac245"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "tqdm",
+  "releases": [
+   {
+    "version": "4.68.4",
+    "time": "2026-07-07T09:58:18.369787Z",
+    "url": "https://files.pythonhosted.org/packages/ae/5f/57ff8b434839e70dab45601284ea413e947a63799891b7553e5960a793a8/tqdm-4.68.4.tar.gz",
+    "algorithm": "sha256",
+    "digest": "19829c9673638f2a0b8617da4cdcb927e831cd88bcfcb6e78d42a4d1af131520"
+   },
+   {
+    "version": "4.69.0",
+    "time": "2026-07-17T18:09:06.200580Z",
+    "url": "https://files.pythonhosted.org/packages/8c/69/40407dfc835517f058b603dbf37a6df094d8582b015a51eddc988febbcb7/tqdm-4.69.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "700c5e85dcd5f009dd6222588a29180a193a748247a5d855b4d67db93d79a53b"
+   },
+   {
+    "version": "4.69.1",
+    "time": "2026-07-24T14:22:02.080988Z",
+    "url": "https://files.pythonhosted.org/packages/dd/84/da0e5038228fa34dfd77c5026b173ed035d2a3ba31f1077590c013de2bff/tqdm-4.69.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "2be21080a0ce17e902c2f1baeb6a74bf551b67bbdfa4bc0109fad471d0b4cb0d"
+   },
+   {
+    "version": "4.70.0",
+    "time": "2026-07-27T11:33:15.271360Z",
+    "url": "https://files.pythonhosted.org/packages/21/3b/6c24bec5be5e743ffd99576daa5cc077722fc7d5bbc00bd133fa0c698dc6/tqdm-4.70.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "55b0b0dbd97462d06ebee91e4dac24ed4d4702be82b24f07e6c1d27e08cea220"
+   },
+   {
+    "version": "4.70.1",
+    "time": "2026-09-11T07:25:16.601180Z",
+    "url": "https://files.pythonhosted.org/packages/0d/ea/b2a5bd54b28a324dae8211928b2d730b6547500342c7e6c6dea08bd0a485/tqdm-4.70.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "cefd0eca11b2a37a3aee776544d4f4ae913f02688135b5556b8788dfa474afc4"
+   },
+   {
+    "version": "4.70.2",
+    "time": "2026-12-15T20:49:40.688678Z",
+    "url": "https://files.pythonhosted.org/packages/68/5d/76f17d96e65e5f163a14e16be5e52e6b86aab549c9fd36a016e731256081/tqdm-4.70.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "ade66c02b42aad5b97ae4ac56d6a3811e1bba404be081ae325e95d510f39079c"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "rich",
+  "releases": [
+   {
+    "version": "14.3.0",
+    "time": "2026-01-24T12:25:46.336099Z",
+    "url": "https://files.pythonhosted.org/packages/aa/9c/137848452e130e71f3ca9a9876751ddcac99e4b1f248ed297996c8c2d728/rich-14.3.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "b75e54d3abbcc49137e83e4db54dc86c5e47687eebc95aa0305363231a36e699"
+   },
+   {
+    "version": "14.3.1",
+    "time": "2026-01-24T21:40:44.847245Z",
+    "url": "https://files.pythonhosted.org/packages/a1/84/4831f881aa6ff3c976f6d6809b58cdfa350593ffc0dc3c58f5f6586780fb/rich-14.3.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "b8c5f568a3a749f9290ec6bddedf835cec33696bfc1e48bcfecb276c7386e4b8"
+   },
+   {
+    "version": "14.3.2",
+    "time": "2026-02-01T16:20:47.908784Z",
+    "url": "https://files.pythonhosted.org/packages/74/99/a4cab2acbb884f80e558b0771e97e21e939c5dfb460f488d19df485e8298/rich-14.3.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "e712f11c1a562a11843306f5ed999475f09ac31ffb64281f73ab29ffdda8b3b8"
+   },
+   {
+    "version": "14.3.3",
+    "time": "2026-02-19T17:23:12.474213Z",
+    "url": "https://files.pythonhosted.org/packages/b3/c6/f3b320c27991c46f43ee9d856302c70dc2d0fb2dba4842ff739d5f46b393/rich-14.3.3.tar.gz",
+    "algorithm": "sha256",
+    "digest": "b8daa0b9e4eef54dd8cf7c86c03713f53241884e814f4e2f5fb342fe520f639b"
+   },
+   {
+    "version": "14.3.4",
+    "time": "2026-04-11T02:57:45.419731Z",
+    "url": "https://files.pythonhosted.org/packages/e9/67/cae617f1351490c25a4b8ac3b8b63a4dda609295d8222bad12242dfdc629/rich-14.3.4.tar.gz",
+    "algorithm": "sha256",
+    "digest": "817e02727f2b25b40ef56f5aa2217f400c8489f79ca8f46ea2b70dd5e14558a9"
+   },
+   {
+    "version": "15.0.0",
+    "time": "2026-04-12T08:24:00.750018Z",
+    "url": "https://files.pythonhosted.org/packages/c0/8f/0722ca900cc807c13a6a0c696dacf35430f72e0ec571c4275d2371fca3e9/rich-15.0.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "edd07a4824c6b40189fb7ac9bc4c52536e9780fbbfbddf6f1e2502c31b068c36"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "pyyaml",
+  "releases": [
+   {
+    "version": "6.0",
+    "time": "2021-10-13T19:40:57.802867Z",
+    "url": "https://files.pythonhosted.org/packages/36/2b/61d51a2c4f25ef062ae3f74576b01638bebad5e045f747ff12643df63844/PyYAML-6.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "68fb519c14306fec9720a2a5b45bc9f0c8d1b9c72adf45c37baedfcd949c35a2"
+   },
+   {
+    "version": "6.0.1",
+    "time": "2023-07-18T00:00:23.308441Z",
+    "url": "https://files.pythonhosted.org/packages/cd/e5/af35f7ea75cf72f2cd079c95ee16797de7cd71f29ea7c68ae5ce7be1eda0/PyYAML-6.0.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "bfdf460b1736c775f2ba9f6a92bca30bc2095067b8a9d77876d1fad6cc3b4a43"
+   },
+   {
+    "version": "6.0.2",
+    "time": "2024-08-06T20:33:50.674207Z",
+    "url": "https://files.pythonhosted.org/packages/54/ed/79a089b6be93607fa5cdaedf301d7dfb23af5f25c398d5ead2525b063e17/pyyaml-6.0.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "d584d9ec91ad65861cc08d42e834324ef890a082e591037abe114850ff7bbc3e"
+   },
+   {
+    "version": "6.0.3",
+    "time": "2025-09-25T21:33:16.546886Z",
+    "url": "https://files.pythonhosted.org/packages/05/8e/961c0007c59b8dd7729d542c61a4d537767a59645b82a0b521206e1e25c2/pyyaml-6.0.3.tar.gz",
+    "algorithm": "sha256",
+    "digest": "d76623373421df22fb4cf8817020cbb7ef15c725b9d5e45f17e189bfc384190f"
+   },
+   {
+    "version": "6.0.4",
+    "time": "2026-11-20T23:37:05.977886Z",
+    "url": "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz",
+    "algorithm": "sha256",
+    "digest": "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
+   },
+   {
+    "version": "6.0.5",
+    "time": "2026-12-15T00:32:42.355197Z",
+    "url": "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz",
+    "algorithm": "sha256",
+    "digest": "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "flask",
+  "releases": [
+   {
+    "version": "3.0.2",
+    "time": "2024-02-03T21:11:44.790102Z",
+    "url": "https://files.pythonhosted.org/packages/3f/e0/a89e8120faea1edbfca1a9b171cff7f2bf62ec860bbafcb2c2387c0317be/flask-3.0.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "822c03f4b799204250a7ee84b1eddc40665395333973dfb9deebfe425fefcb7d"
+   },
+   {
+    "version": "3.0.3",
+    "time": "2024-04-07T19:26:11.035227Z",
+    "url": "https://files.pythonhosted.org/packages/41/e1/d104c83026f8d35dfd2c261df7d64738341067526406b40190bc063e829a/flask-3.0.3.tar.gz",
+    "algorithm": "sha256",
+    "digest": "ceb27b0af3823ea2737928a4d99d125a06175b8512c445cbd9a9ce200ef76842"
+   },
+   {
+    "version": "3.1.0",
+    "time": "2024-11-13T18:24:38.127413Z",
+    "url": "https://files.pythonhosted.org/packages/89/50/dff6380f1c7f84135484e176e0cac8690af72fa90e932ad2a0a60e28c69b/flask-3.1.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "5f873c5184c897c8d9d1b05df1e3d01b14910ce69607a117bd3277098a5836ac"
+   },
+   {
+    "version": "3.1.1",
+    "time": "2025-05-13T15:01:17.447750Z",
+    "url": "https://files.pythonhosted.org/packages/c0/de/e47735752347f4128bcf354e0da07ef311a78244eba9e3dc1d4a5ab21a98/flask-3.1.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "284c7b8f2f58cb737f0cf1c30fd7eaf0ccfcde196099d24ecede3fc2005aa59e"
+   },
+   {
+    "version": "3.1.2",
+    "time": "2025-08-19T21:03:21.205129Z",
+    "url": "https://files.pythonhosted.org/packages/dc/6d/cfe3c0fcc5e477df242b98bfe186a4c34357b4847e87ecaef04507332dab/flask-3.1.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "bf656c15c80190ed628ad08cdfd3aaa35beb087855e2f494910aa3774cc4fd87"
+   },
+   {
+    "version": "3.1.3",
+    "time": "2026-02-19T05:00:57.678803Z",
+    "url": "https://files.pythonhosted.org/packages/26/00/35d85dcce6c57fdc871f3867d465d780f302a175ea360f62533f12b27e2b/flask-3.1.3.tar.gz",
+    "algorithm": "sha256",
+    "digest": "0ef0e52b8a9cd932855379197dd8f94047b359ca0a78695144304cb45f87c9eb"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "attrs",
+  "releases": [
+   {
+    "version": "24.3.0",
+    "time": "2024-12-16T06:59:29.899504Z",
+    "url": "https://files.pythonhosted.org/packages/48/c8/6260f8ccc11f0917360fc0da435c5c9c7504e3db174d5a12a1494887b045/attrs-24.3.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "8f5c07333d543103541ba7be0e2ce16eeee8130cb0b3f9238ab904ce1e85baff"
+   },
+   {
+    "version": "25.1.0",
+    "time": "2025-01-25T11:30:12.508466Z",
+    "url": "https://files.pythonhosted.org/packages/49/7c/fdf464bcc51d23881d110abd74b512a42b3d5d376a55a831b44c603ae17f/attrs-25.1.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "1c97078a80c814273a76b2a298a932eb681c87415c11dee0a6921de7f1b02c3e"
+   },
+   {
+    "version": "25.2.0",
+    "time": "2025-03-12T10:02:24.562043Z",
+    "url": "https://files.pythonhosted.org/packages/69/82/3c4e1d44f3cbaa2a578127d641fe385ba3bff6c38b789447ae11a21fa413/attrs-25.2.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "18a06db706db43ac232cce80443fcd9f2500702059ecf53489e3c5a3f417acaf"
+   },
+   {
+    "version": "25.3.0",
+    "time": "2025-03-13T11:10:22.779106Z",
+    "url": "https://files.pythonhosted.org/packages/5a/b0/1367933a8532ee6ff8d63537de4f1177af4bff9f3e829baf7331f595bb24/attrs-25.3.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "75d7cefc7fb576747b2c81b4442d4d4a1ce0900973527c011d1030fd3bf4af1b"
+   },
+   {
+    "version": "25.4.0",
+    "time": "2025-10-06T13:54:44.725223Z",
+    "url": "https://files.pythonhosted.org/packages/6b/5c/685e6633917e101e5dcb62b9dd76946cbb57c26e133bae9e0cd36033c0a9/attrs-25.4.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "16d5969b87f0859ef33a48b35d55ac1be6e42ae49d5e853b597db70c35c57e11"
+   },
+   {
+    "version": "26.1.0",
+    "time": "2026-03-19T14:22:25.026315Z",
+    "url": "https://files.pythonhosted.org/packages/9a/8e/82a0fe20a541c03148528be8cac2408564a6c9a0cc7e9171802bc1d26985/attrs-26.1.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "d03ceb89cb322a8fd706d4fb91940737b6642aa36998fe130a9bc96c985eff32"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "packaging",
+  "releases": [
+   {
+    "version": "25.0",
+    "time": "2025-04-19T11:48:59.673349Z",
+    "url": "https://files.pythonhosted.org/packages/a1/d4/1fc4078c65507b51b96ca8f8c3ba19e6a61c8253c72794544580a7b6c24d/packaging-25.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "d443872c98d677bf60f6a1f2f8c1cb748e8fe762d2bf9d3148b5599295b0fc4f"
+   },
+   {
+    "version": "26.0",
+    "time": "2026-01-21T20:50:39.064191Z",
+    "url": "https://files.pythonhosted.org/packages/65/ee/299d360cdc32edc7d2cf530f3accf79c4fca01e96ffc950d8a52213bd8e4/packaging-26.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "00243ae351a257117b6a241061796684b084ed1c516a08c48a3f7e147a9d80b4"
+   },
+   {
+    "version": "26.1",
+    "time": "2026-04-14T21:12:49.362071Z",
+    "url": "https://files.pythonhosted.org/packages/df/de/0d2b39fb4af88a0258f3bac87dfcbb48e73fbdea4a2ed0e2213f9a4c2f9a/packaging-26.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "f042152b681c4bfac5cae2742a55e103d27ab2ec0f3d88037136b6bfe7c9c5de"
+   },
+   {
+    "version": "26.2",
+    "time": "2026-04-24T20:15:23.917886Z",
+    "url": "https://files.pythonhosted.org/packages/d7/f1/e7a6dd94a8d4a5626c03e4e99c87f241ba9e350cd9e6d75123f992427270/packaging-26.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "ff452ff5a3e828ce110190feff1178bb1f2ea2281fa2075aadb987c2fb221661"
+   },
+   {
+    "version": "26.3",
+    "time": "2026-08-04T18:15:28.737071Z",
+    "url": "https://files.pythonhosted.org/packages/7d/fa/3944b40b07da9ce895c0e6303a5ab7d53da063554f534556b134a54d6093/packaging-26.3.tar.gz",
+    "algorithm": "sha256",
+    "digest": "94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79"
+   },
+   {
+    "version": "26.4",
+    "time": "2026-11-23T21:44:11.152574Z",
+    "url": "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz",
+    "algorithm": "sha256",
+    "digest": "c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "colorama",
+  "releases": [
+   {
+    "version": "0.4.0",
+    "time": "2018-10-10T14:47:13.190695Z",
+    "url": "https://files.pythonhosted.org/packages/55/d5/c35bd3e63757ac767105f8695b055581d8b8dd8c22fef020ebefa2a3725d/colorama-0.4.0.zip",
+    "algorithm": "sha256",
+    "digest": "c9b54bebe91a6a803e0772c8561d53f2926bfeb17cd141fbabcb08424086595c"
+   },
+   {
+    "version": "0.4.1",
+    "time": "2018-11-25T12:14:09.261731Z",
+    "url": "https://files.pythonhosted.org/packages/76/53/e785891dce0e2f2b9f4b4ff5bc6062a53332ed28833c7afede841f46a5db/colorama-0.4.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "05eed71e2e327246ad6b38c540c4a3117230b19679b875190486ddd2d721422d"
+   },
+   {
+    "version": "0.4.3",
+    "time": "2019-12-06T20:46:32.948250Z",
+    "url": "https://files.pythonhosted.org/packages/82/75/f2a4c0c94c85e2693c229142eb448840fba0f9230111faa889d1f541d12d/colorama-0.4.3.tar.gz",
+    "algorithm": "sha256",
+    "digest": "e96da0d330793e2cb9485e9ddfd918d456036c7149416295932478192f4436a1"
+   },
+   {
+    "version": "0.4.4",
+    "time": "2020-10-15T18:36:33.372380Z",
+    "url": "https://files.pythonhosted.org/packages/1f/bb/5d3246097ab77fa083a61bd8d3d527b7ae063c7d8e8671b1cf8c4ec10cbe/colorama-0.4.4.tar.gz",
+    "algorithm": "sha256",
+    "digest": "5941b2b48a20143d2267e95b1c2a7603ce057ee39fd88e7329b0c292aa16869b"
+   },
+   {
+    "version": "0.4.5",
+    "time": "2022-06-16T12:34:47.780887Z",
+    "url": "https://files.pythonhosted.org/packages/2b/65/24d033a9325ce42ccbfa3ca2d0866c7e89cc68e5b9d92ecaba9feef631df/colorama-0.4.5.tar.gz",
+    "algorithm": "sha256",
+    "digest": "e6c6b4334fc50988a639d9b98aa429a0b57da6e17b9a44f0451f930b6967b7a4"
+   },
+   {
+    "version": "0.4.6",
+    "time": "2022-10-25T02:36:22.414799Z",
+    "url": "https://files.pythonhosted.org/packages/d8/53/6f443c9a4a8358a93a6792e2acffb9d9d5cb0a5cfd8802644b7b1c9a02e4/colorama-0.4.6.tar.gz",
+    "algorithm": "sha256",
+    "digest": "08695f5cb7ed6e0531a20572697297273c47b8cae5a63ffc6d6ed5c201be6e44"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "httpx",
+  "releases": [
+   {
+    "version": "0.27.0",
+    "time": "2024-02-21T13:07:52.434411Z",
+    "url": "https://files.pythonhosted.org/packages/5c/2d/3da5bdf4408b8b2800061c339f240c1802f2e82d55e50bd39c5a881f47f0/httpx-0.27.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "a0cb88a46f32dc874e04ee956e4c2764aba2aa228f650b06788ba6bda2962ab5"
+   },
+   {
+    "version": "0.27.1",
+    "time": "2024-08-27T11:30:40.002698Z",
+    "url": "https://files.pythonhosted.org/packages/67/78/d716ef978b5c5b25b50c5ad9ed39b5e83c1e653cbcd86122a9a73814264c/httpx-0.27.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "ce9d45798d6d047b7db67d7949e371f2b453105a53d8df315564b2483d346878"
+   },
+   {
+    "version": "0.27.2",
+    "time": "2024-08-27T12:54:01.334048Z",
+    "url": "https://files.pythonhosted.org/packages/78/82/08f8c936781f67d9e6b9eeb8a0c8b4e406136ea4c3d1f89a5db71d42e0e6/httpx-0.27.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "f7c2be1d2f3c3c3160d441802406b206c2b76f5947b11115e6df10c6c65e66c2"
+   },
+   {
+    "version": "0.28.0",
+    "time": "2024-11-28T14:54:56.977187Z",
+    "url": "https://files.pythonhosted.org/packages/10/df/676b7cf674dd1bdc71a64ad393c89879f75e4a0ab8395165b498262ae106/httpx-0.28.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "0858d3bab51ba7e386637f22a61d8ccddaeec5f3fe4209da3a6168dbb91573e0"
+   },
+   {
+    "version": "0.28.1",
+    "time": "2024-12-06T15:37:23.222462Z",
+    "url": "https://files.pythonhosted.org/packages/b1/df/48c586a5fe32a0f01324ee087459e112ebb7224f646c0b5023f5e79e9956/httpx-0.28.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "75e98c5f16b0f35b567856f597f06ff2270a374470a5c2392242528e3e3e42fc"
+   },
+   {
+    "version": "0.29.0",
+    "time": "2026-11-26T15:58:37.028107Z",
+    "url": "https://files.pythonhosted.org/packages/9a/d5/b4d2c4d397b7c0222635cd069098f232fb5cba31f6749e77b339e263b52c/httpx-0.29.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "700928ee6c1f4213795e67c47eba8f8553639069fea89199f71d654e38edc593"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "jinja2",
+  "releases": [
+   {
+    "version": "3.1.1",
+    "time": "2022-03-25T22:32:57.754607Z",
+    "url": "https://files.pythonhosted.org/packages/89/e3/b36266381ae7a1310a653bb85f4f3658c462a69634fa9b2fef76252a50ed/Jinja2-3.1.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "640bed4bb501cbd17194b3cace1dc2126f5b619cf068a726b98192a0fde74ae9"
+   },
+   {
+    "version": "3.1.2",
+    "time": "2022-04-28T17:21:27.579532Z",
+    "url": "https://files.pythonhosted.org/packages/7a/ff/75c28576a1d900e87eb6335b063fab47a8ef3c8b4d88524c4bf78f670cce/Jinja2-3.1.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "31351a702a408a9e7595a8fc6150fc3f43bb6bf7e319770cbc0db9df9437e852"
+   },
+   {
+    "version": "3.1.3",
+    "time": "2024-01-10T23:12:21.133641Z",
+    "url": "https://files.pythonhosted.org/packages/b2/5e/3a21abf3cd467d7876045335e681d276ac32492febe6d98ad89562d1a7e1/Jinja2-3.1.3.tar.gz",
+    "algorithm": "sha256",
+    "digest": "ac8bd6544d4bb2c9792bf3a159e80bba8fda7f07e81bc3aed565432d5925ba90"
+   },
+   {
+    "version": "3.1.4",
+    "time": "2024-05-05T23:42:02.455073Z",
+    "url": "https://files.pythonhosted.org/packages/ed/55/39036716d19cab0747a5020fc7e907f362fbf48c984b14e62127f7e68e5d/jinja2-3.1.4.tar.gz",
+    "algorithm": "sha256",
+    "digest": "4a3aee7acbbe7303aede8e9648d13b8bf88a429282aa6122a993f0ac800cb369"
+   },
+   {
+    "version": "3.1.5",
+    "time": "2024-12-21T18:30:22.828157Z",
+    "url": "https://files.pythonhosted.org/packages/af/92/b3130cbbf5591acf9ade8708c365f3238046ac7cb8ccba6e81abccb0ccff/jinja2-3.1.5.tar.gz",
+    "algorithm": "sha256",
+    "digest": "8fefff8dc3034e27bb80d67c671eb8a9bc424c0ef4c0826edbff304cceff43bb"
+   },
+   {
+    "version": "3.1.6",
+    "time": "2025-03-05T20:05:02.478302Z",
+    "url": "https://files.pythonhosted.org/packages/df/bf/f7da0350254c0ed7c72f3e33cef02e048281fec7ecec5f032d4aac52226b/jinja2-3.1.6.tar.gz",
+    "algorithm": "sha256",
+    "digest": "0137fb05990d35f1275a587e9aee6d56da821fc83491a0fb838183be43f66d6d"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "platformdirs",
+  "releases": [
+   {
+    "version": "4.14.8",
+    "time": "2026-11-20T08:14:52.630328Z",
+    "url": "https://files.pythonhosted.org/packages/71/18/0b0d99f5bf164f04a7a9534c3dbdbe4d5fd2b382667685ad40c192c4d3d1/platformdirs-4.14.8.tar.gz",
+    "algorithm": "sha256",
+    "digest": "96893d686e84e9e6f358a9ea41a8de544df66dbf2ba6cda250e7dc73acf85b9b"
+   },
+   {
+    "version": "4.14.9",
+    "time": "2026-11-27T20:53:44.721221Z",
+    "url": "https://files.pythonhosted.org/packages/d6/96/549558270586699a271a18b1111482dc3fc39baa0ef61d183e230d2c961d/platformdirs-4.14.9.tar.gz",
+    "algorithm": "sha256",
+    "digest": "c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d"
+   },
+   {
+    "version": "4.14.10",
+    "time": "2026-12-09T02:06:06.528160Z",
+    "url": "https://files.pythonhosted.org/packages/d5/be/01f40680d6981259c43e296bcd52145da40fdeca1899878df8c744165430/platformdirs-4.14.10.tar.gz",
+    "algorithm": "sha256",
+    "digest": "4c3da89ceb5c706064290a7c1e38bda618f8efeeecb10b738312a35ed6d9e2f0"
+   },
+   {
+    "version": "4.15.0",
+    "time": "2026-12-14T15:33:57.406232Z",
+    "url": "https://files.pythonhosted.org/packages/f3/8e/b120869a9fe1c7c171c924d51c0694b81d545c0eff4167d28729454956c7/platformdirs-4.15.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "9eec30ef2018b9ce6c5644a64c9d87b3dbc2329dd759747bc61e5683238971c4"
+   },
+   {
+    "version": "4.15.1",
+    "time": "2026-12-15T00:35:16.390634Z",
+    "url": "https://files.pythonhosted.org/packages/a2/2d/ee27732f2e2f29a14cbeaebfb5ffd4cd35e1d4336116dfc868c66b8868e6/platformdirs-4.15.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "37a065fca59e22cfaa8774a1782e1583323c7675f6c2561f69a015d6669f6251"
+   },
+   {
+    "version": "4.16.0",
+    "time": "2026-12-18T00:04:30.806646Z",
+    "url": "https://files.pythonhosted.org/packages/b8/8d/c3b0840a40572d99481fdec63432d5c628be59b9757f1c94252c6196a8b6/platformdirs-4.16.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "95b650a05a7ff99a7b1dc618e19ae3fd4711431d0bd42fef3ece7d4014b6a2ef"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "wheel",
+  "releases": [
+   {
+    "version": "0.45.0",
+    "time": "2024-11-08T21:45:01.476496Z",
+    "url": "https://files.pythonhosted.org/packages/e7/52/fd4516fb8f7d11a08e3f9cd69eb1558f098ab67e79f32d920c4974ee550f/wheel-0.45.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "a57353941a3183b3d5365346b567a260a0602a0f8a635926a7dede41b94c674a"
+   },
+   {
+    "version": "0.45.1",
+    "time": "2024-11-23T00:18:23.513421Z",
+    "url": "https://files.pythonhosted.org/packages/8a/98/2d9906746cdc6a6ef809ae6338005b3f21bb568bea3165cfc6a243fdc25c/wheel-0.45.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "661e1abd9198507b1409a20c02106d9670b2576e916d58f520316666abca6729"
+   },
+   {
+    "version": "0.46.2",
+    "time": "2026-01-21T23:55:25.838575Z",
+    "url": "https://files.pythonhosted.org/packages/9b/92/3a64fa9639b8e290fe8630d8067a66f7c5510845c6d73686ad880c9b04d9/wheel-0.46.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "3d79e48fde9847618a5a181f3cc35764c349c752e2fe911e65fa17faab9809b0"
+   },
+   {
+    "version": "0.46.3",
+    "time": "2026-01-22T12:39:49.136819Z",
+    "url": "https://files.pythonhosted.org/packages/89/24/a2eb353a6edac9a0303977c4cb048134959dd2a51b48a269dfc9dde00c8a/wheel-0.46.3.tar.gz",
+    "algorithm": "sha256",
+    "digest": "e3e79874b07d776c40bd6033f8ddf76a7dad46a7b8aa1b2787a83083519a1803"
+   },
+   {
+    "version": "0.47.0",
+    "time": "2026-04-22T15:51:27.727817Z",
+    "url": "https://files.pythonhosted.org/packages/39/62/75f18a0f03b4219c456652c7780e4d749b929eb605c098ce3a5b6b6bc081/wheel-0.47.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "cc72bd1009ba0cf63922e28f94d9d83b920aa2bb28f798a31d0691b02fa3c9b3"
+   },
+   {
+    "version": "0.48.0",
+    "time": "2026-08-11T22:02:27.327210Z",
+    "url": "https://files.pythonhosted.org/packages/d0/20/50ed6bdf27dec98b568a8ae25dc599f35baa3d9709f9e83fd1edb56b9a90/wheel-0.48.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "94800765601e9171bf5d58d066e640662842bcedcbab982b2c90787a2c987322"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "filelock",
+  "releases": [
+   {
+    "version": "4.5.2",
+    "time": "2026-12-12T17:44:36.761041Z",
+    "url": "https://files.pythonhosted.org/packages/4a/7e/52bf857e95fbad84c28d58fb33bcaa884dc64873c75a0e7604b301ad4bd7/filelock-4.5.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "746171db62cdb82528ce0e20ba18bbc50b221cd46b65b124c78acca04fdae391"
+   },
+   {
+    "version": "4.5.3",
+    "time": "2026-12-13T04:21:31.447572Z",
+    "url": "https://files.pythonhosted.org/packages/95/a2/adc9a21c8f6de30a0851a76d169b1a46e0abf98decb4866fb23a8a742fd1/filelock-4.5.3.tar.gz",
+    "algorithm": "sha256",
+    "digest": "d61a1ef06e7eb38e07eff592fc365bbb57e1811fc3f916cd571518a1f2743f60"
+   },
+   {
+    "version": "4.6.0",
+    "time": "2026-12-14T16:40:31.527458Z",
+    "url": "https://files.pythonhosted.org/packages/12/dd/24042b44033a30ca2a7f5cf64ae40fd33b3469508dcc60844805a6c40467/filelock-4.6.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "2551a23c23cc31420d022ffcbba97c6fc6999a1abb40a2ddeda38a72b91028c5"
+   },
+   {
+    "version": "4.6.1",
+    "time": "2026-12-15T00:35:53.187819Z",
+    "url": "https://files.pythonhosted.org/packages/33/44/5d37914469482422d81588e1fa7b887f4ce7766bff6cae20fa3c954f306e/filelock-4.6.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "b72b07931ad7e6033dd8c056d539727a97ada691de0b78cdc4c6cdc917fcc5c0"
+   },
+   {
+    "version": "4.6.2",
+    "time": "2026-12-18T00:16:36.230133Z",
+    "url": "https://files.pythonhosted.org/packages/e1/5a/5bdcce1c2256e39a5d0c9e67f3bfaccdf86d951b418b2efc8736a2a700e0/filelock-4.6.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "0b1f2853ba8e2497316a5c8df19f02c2d658d3c4374a24206a5c8a0b071f874a"
+   },
+   {
+    "version": "4.7.0",
+    "time": "2026-12-18T23:46:05.467336Z",
+    "url": "https://files.pythonhosted.org/packages/fd/31/6a97257d2f6c287adae314ac5cdaf20fd89d700497daacbb16b9fa415b73/filelock-4.7.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "e8bd243a446fc6d5b72beaf66ea9c8fe861b9c9282cd22866c41e9899182c076"
+   }
+  ]
+ },
+ {
+  "ecosystem": "pypi",
+  "name": "pytest",
+  "releases": [
+   {
+    "version": "9.0.1",
+    "time": "2025-11-12T13:05:09.333004Z",
+    "url": "https://files.pythonhosted.org/packages/07/56/f013048ac4bc4c1d9be45afd4ab209ea62822fb1598f40687e6bf45dcea4/pytest-9.0.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "3e9c069ea73583e255c3b21cf46b8d3c56f6e3a1a8f6da94ccb0fcf57b9d73c8"
+   },
+   {
+    "version": "9.0.2",
+    "time": "2025-12-06T21:30:51.014628Z",
+    "url": "https://files.pythonhosted.org/packages/d1/db/7ef3487e0fb0049ddb5ce41d3a49c235bf9ad299b6a25d5780a89f19230f/pytest-9.0.2.tar.gz",
+    "algorithm": "sha256",
+    "digest": "75186651a92bd89611d1d9fc20f0b4345fd827c41ccd5c299a868a05d70edf11"
+   },
+   {
+    "version": "9.0.3",
+    "time": "2026-04-07T17:16:18.027317Z",
+    "url": "https://files.pythonhosted.org/packages/7d/0d/549bd94f1a0a402dc8cf64563a117c0f3765662e2e668477624baeec44d5/pytest-9.0.3.tar.gz",
+    "algorithm": "sha256",
+    "digest": "b86ada508af81d19edeb213c681b1d48246c1a91d304c6c81a427674c17eb91c"
+   },
+   {
+    "version": "9.1.0",
+    "time": "2026-06-13T18:52:45.983537Z",
+    "url": "https://files.pythonhosted.org/packages/84/0e/b5858858d74958632c49b72cb25a3976ff9f632397626715be71c89d3971/pytest-9.1.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "41dd9148c08072446394cefd3d79701701335a9f4cae69ba92e39f6c7f5c061c"
+   },
+   {
+    "version": "9.1.1",
+    "time": "2026-06-19T10:58:32.857420Z",
+    "url": "https://files.pythonhosted.org/packages/e4/47/b9efed96c114afcfa3c9d3fe98a76a1d14c74a9e266d397cf6eb64be5e01/pytest-9.1.1.tar.gz",
+    "algorithm": "sha256",
+    "digest": "1088fbde8f2b49d95a549a195707afa7a76a3ce9bcadc26b6d71f0ffda5fe313"
+   },
+   {
+    "version": "9.2.0",
+    "time": "2026-10-27T21:30:20.728655Z",
+    "url": "https://files.pythonhosted.org/packages/79/42/bb4641652e58dedeac2ec51abc1f8cae4fee4ec63899a0999016229a0f2a/pytest-9.2.0.tar.gz",
+    "algorithm": "sha256",
+    "digest": "97c4f3b1f3c7414aa36465e09b8220f1d03627993bd51b1282e193753c80557b"
+   }
+  ]
+ }
+]

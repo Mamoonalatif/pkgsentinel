@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pkgsentinel"
+version = "0.1.0"
+description = "Flags npm/PyPI releases that gain dangerous behaviour compared with their own history"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = ["numpy", "scikit-learn", "tree-sitter>=0.25", "tree-sitter-javascript>=0.25"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "jsonschema"]
+
+[project.scripts]
+pkgsentinel = "pkgsentinel.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
