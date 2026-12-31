@@ -1,5 +1,7 @@
 # PkgSentinel
 
+[![CI](https://github.com/Mamoonalatif/pkgsentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/Mamoonalatif/pkgsentinel/actions/workflows/ci.yml)
+
 Flags an npm or PyPI release that **gains** dangerous behaviour compared with the package's own history,
 without installing or running it.
 
