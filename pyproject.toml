@@ -12,7 +12,8 @@ requires-python = ">=3.10"
 dependencies = ["numpy", "scikit-learn", "tree-sitter>=0.25", "tree-sitter-javascript>=0.25"]
 
 [project.optional-dependencies]
-dev = ["pytest", "ruff", "jsonschema"]
+web = ["fastapi", "uvicorn", "python-multipart"]
+dev = ["pytest", "ruff", "jsonschema", "httpx"]
 
 [project.scripts]
 pkgsentinel = "pkgsentinel.cli:main"

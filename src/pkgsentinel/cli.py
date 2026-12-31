@@ -38,6 +38,8 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--json", action="store_true")
     p.add_argument("--sarif", type=Path)
     p.add_argument("--ollama", metavar="MODEL", help="add a local-model summary")
+    p = sub.add_parser("serve", help="web page on 127.0.0.1")
+    p.add_argument("--port", type=int, default=8002)
     for name, help_text in (("collect", "download the evaluation releases"), ("eval", "run the experiments")):
         p = sub.add_parser(name, help=help_text)
         p.add_argument("--cache", type=Path, default=Path("data/cache"))
@@ -56,6 +58,13 @@ def main(argv: list[str] | None = None) -> None:
         if args.sarif:
             args.sarif.write_text(json.dumps(sarif(report), indent=2), "utf-8")
         raise SystemExit(1 if report["suspicious"] else 0)
+    if args.command == "serve":
+        import uvicorn
+
+        from .web import create_app
+
+        uvicorn.run(create_app(), host="127.0.0.1", port=args.port)
+        return
     from . import evaluate
 
     if args.command == "collect":

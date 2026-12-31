@@ -1,9 +1,18 @@
 # PkgSentinel
 
+![PkgSentinel, with its mascot Jasoos](docs/banner.svg)
+
 [![CI](https://github.com/Mamoonalatif/pkgsentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/Mamoonalatif/pkgsentinel/actions/workflows/ci.yml)
 
 Flags an npm or PyPI release that **gains** dangerous behaviour compared with the package's own history,
 without installing or running it.
+
+## Screenshots
+
+![Scan result for the demo package](docs/result.png)
+
+`pkgsentinel serve` after **Run demo**: a made-up library whose new version adds an install script that sends
+environment variables away.
 
 ## Problem
 
@@ -36,8 +45,9 @@ flowchart LR
 ## Run it
 
 ```powershell
-pip install -e ".[dev]"
+pip install -e ".[web,dev]"
 pytest
+pkgsentinel serve                 # web page on http://127.0.0.1:8002
 pkgsentinel scan npm:chalk
 pkgsentinel scan path\to\package.tgz --history path\to\previous.tgz --sarif out.sarif
 pkgsentinel collect
