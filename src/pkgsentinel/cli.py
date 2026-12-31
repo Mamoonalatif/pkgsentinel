@@ -1,6 +1,9 @@
 import argparse
 import json
 import re
+import sys
+import tarfile
+import zipfile
 from pathlib import Path
 
 from . import registry
@@ -19,7 +22,7 @@ def load(target: str, previous: int) -> tuple[dict, list[dict]]:
     index = len(all_releases) - 1 if version is None else next(
         (i for i, r in enumerate(all_releases) if r["version"] == version), None)
     if index is None:
-        raise SystemExit(f"no release {version} of {name}")
+        raise ValueError(f"no release {version} of {name}")
     def fetch(r):
         return read_archive(registry.download(r))
     return fetch(all_releases[index]), [fetch(r) for r in all_releases[max(0, index - previous) : index]]
@@ -42,8 +45,12 @@ def main(argv: list[str] | None = None) -> None:
     args = parser.parse_args(argv)
 
     if args.command == "scan":
-        files, history = load(args.target, args.previous)
-        history += [read_path(h) for h in args.history]
+        try:
+            files, history = load(args.target, args.previous)
+            history += [read_path(h) for h in args.history]
+        except (OSError, ValueError, tarfile.TarError, zipfile.BadZipFile) as error:
+            print(f"cannot scan {args.target}: {error}", file=sys.stderr)
+            raise SystemExit(2) from None  # 1 means "suspicious", so failures need their own code
         report = analyze(build_graph(files), [build_graph(h) for h in history] if history else None)
         print(json.dumps(report, indent=2) if args.json else explain(report, args.ollama))
         if args.sarif:

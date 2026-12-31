@@ -5,6 +5,7 @@ safe character set before they reach any model.
 """
 import json
 import re
+import sys
 import urllib.request
 
 from .package import Graph
@@ -55,7 +56,8 @@ def explain(report: dict, model: str | None = None) -> str:
                                          {"Content-Type": "application/json"})
         with urllib.request.urlopen(request, timeout=120) as response:
             text = json.load(response)["response"].strip()
-    except (OSError, ValueError, KeyError):
+    except (OSError, ValueError, KeyError) as error:
+        print(f"no model summary: Ollama did not answer ({error})", file=sys.stderr)
         return template(report)
     return template(report) + "\n\nModel summary (does not affect the verdict):\n" + text
 

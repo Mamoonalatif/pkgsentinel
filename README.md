@@ -72,6 +72,8 @@ The false-alarm rate comes from real updates, but only of 40 well-maintained pop
 - Analysis is per file: no flow across files or through dynamic names. Flow ignores statement order.
 - Function bodies are skipped when tracking values, and very large expressions are cut off.
 - A package with no history gets the single-version view, which is much weaker.
+- The threshold favours few false alarms. An update that only adds run-time code sending every environment
+  variable to the network scores 2.25 against a threshold of 6: it is listed, but the package is not flagged.
 - A patient attacker can add the behaviour over several releases.
 - The `--ollama` summary has not been run with a real model here.
 
